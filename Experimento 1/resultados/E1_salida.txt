@@ -1,0 +1,273 @@
+Experimento 1: Optimizacion de los pesos de la funcion de prioridad.
+Algoritmos: Hooke-Jeeves, Nelder-Mead, Powell + seccion dorada y Cauchy.
+
+
+Punto inicial: (1, 1, 1)
+
+Archivo datos/E1_escenarios_semillas_10001-11000.csv: 600000 filas, 1000 escenarios (semillas 10001-11000)
+Validacion: C.U.R. ROHE = 0.021417 (fallas 12.312); pesos iguales ROHE = 0.021389 (fallas 11.563)
+
+Archivo datos/E1_escenarios_semillas_1-1000.csv: 600000 filas, 1000 escenarios (semillas 1-1000)
+ROHE con pesos iguales (entrenamiento): 0.021048
+
+--- Hooke-Jeeves | semillas 1-1000 ---
+  Iteracion  1  w~ = (0.250, 0.750, 0.000)  ROHE = 0.022157  Delta = 0.5
+  Iteracion  2  w~ = (0.250, 0.750, 0.000)  ROHE = 0.022157  Delta = 0.25
+  Iteracion  3  w~ = (0.250, 0.750, 0.000)  ROHE = 0.022157  Delta = 0.125
+  Iteracion  4  w~ = (0.250, 0.750, 0.000)  ROHE = 0.022157  Delta = 0.0625
+  Iteracion  5  w~ = (0.246, 0.754, 0.000)  ROHE = 0.022164  Delta = 0.0625
+  Iteracion  6  w~ = (0.246, 0.754, 0.000)  ROHE = 0.022164  Delta = 0.03125
+  Iteracion  7  w~ = (0.248, 0.752, 0.000)  ROHE = 0.022165  Delta = 0.03125
+  Iteracion  8  w~ = (0.248, 0.752, 0.000)  ROHE = 0.022165  Delta = 0.01562
+  Iteracion  9  w~ = (0.248, 0.752, 0.000)  ROHE = 0.022165  Delta = 0.007812
+El optimo es: w~ = (0.2481, 0.7519, 0.0000)
+ROHE: 0.022165
+Evaluaciones: 82
+
+--- Nelder-Mead | semillas 1-1000 ---
+  Iteracion  1  w~ = (0.286, 0.429, 0.286)  ROHE = 0.021385  tamano = 0.7071
+  Iteracion  2  w~ = (0.500, 0.500, 0.000)  ROHE = 0.021840  tamano = 1.225
+  Iteracion  3  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 1.5
+  Iteracion  4  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 1.225
+  Iteracion  5  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 1.118
+  Iteracion  6  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.7244
+  Iteracion  7  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.6872
+  Iteracion  8  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.6364
+  Iteracion  9  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.3736
+  Iteracion 10  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.3736
+  Iteracion 11  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.3736
+  Iteracion 12  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.2412
+  Iteracion 13  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.1206
+  Iteracion 14  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.06031
+  Iteracion 15  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.06031
+  Iteracion 16  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.05442
+  Iteracion 17  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.05442
+  Iteracion 18  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.05442
+  Iteracion 19  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.04365
+  Iteracion 20  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.04365
+  Iteracion 21  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.03882
+  Iteracion 22  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.03882
+  Iteracion 23  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.03882
+  Iteracion 24  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.03882
+  Iteracion 25  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.01941
+  Iteracion 26  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.01941
+  Iteracion 27  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022144  tamano = 0.01941
+  Iteracion 28  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022145  tamano = 0.009956
+El optimo es: w~ = (0.1999, 0.8001, 0.0000)
+ROHE: 0.022145
+Evaluaciones: 62
+
+--- Powell + seccion dorada | semillas 1-1000 ---
+  Iteracion  1  w~ = (0.026, 0.971, 0.003)  ROHE = 0.022144  ciclo = 1
+  Iteracion  2  w~ = (0.027, 0.972, 0.001)  ROHE = 0.022148  ciclo = 2
+  Iteracion  3  w~ = (0.027, 0.972, 0.002)  ROHE = 0.022149  ciclo = 3
+  Iteracion  4  w~ = (0.027, 0.972, 0.002)  ROHE = 0.022149  ciclo = 4
+El optimo es: w~ = (0.0265, 0.9718, 0.0017)
+ROHE: 0.022149
+Evaluaciones: 226
+
+--- Cauchy h=1e-4 | semillas 1-1000 ---
+  Iteracion  1  w~ = (0.333, 0.333, 0.333)  ROHE = 0.021048  ||grad|| = 0.01634
+  sin mejora: el metodo se detiene
+El optimo es: w~ = (0.3333, 0.3333, 0.3333)
+ROHE: 0.021048
+Evaluaciones: 20
+
+--- Cauchy h=0.25 | semillas 1-1000 ---
+  Iteracion  1  w~ = (0.333, 0.333, 0.333)  ROHE = 0.021048  ||grad|| = 0.0008979
+  Iteracion  2  w~ = (0.281, 0.592, 0.127)  ROHE = 0.021958  ||grad|| = 0.000555
+  Iteracion  3  w~ = (0.237, 0.731, 0.032)  ROHE = 0.022140  ||grad|| = 0.0002206
+  Iteracion  4  w~ = (0.249, 0.746, 0.005)  ROHE = 0.022154  ||grad|| = 0.0001032
+  Iteracion  5  w~ = (0.249, 0.750, 0.002)  ROHE = 0.022165  ||grad|| = 8.108e-05
+  sin mejora: el metodo se detiene
+El optimo es: w~ = (0.2486, 0.7496, 0.0019)
+ROHE: 0.022165
+Evaluaciones: 96
+
+Archivo datos/E1_escenarios_semillas_1001-2000.csv: 600000 filas, 1000 escenarios (semillas 1001-2000)
+ROHE con pesos iguales (entrenamiento): 0.021425
+
+--- Hooke-Jeeves | semillas 1001-2000 ---
+  Iteracion  1  w~ = (0.333, 0.667, 0.000)  ROHE = 0.022444  Delta = 0.5
+  Iteracion  2  w~ = (0.333, 0.667, 0.000)  ROHE = 0.022444  Delta = 0.25
+  Iteracion  3  w~ = (0.321, 0.679, 0.000)  ROHE = 0.022450  Delta = 0.25
+  Iteracion  4  w~ = (0.321, 0.679, 0.000)  ROHE = 0.022450  Delta = 0.125
+  Iteracion  5  w~ = (0.321, 0.679, 0.000)  ROHE = 0.022450  Delta = 0.0625
+  Iteracion  6  w~ = (0.321, 0.679, 0.000)  ROHE = 0.022450  Delta = 0.03125
+  Iteracion  7  w~ = (0.321, 0.679, 0.000)  ROHE = 0.022450  Delta = 0.01562
+  Iteracion  8  w~ = (0.321, 0.679, 0.000)  ROHE = 0.022450  Delta = 0.007812
+El optimo es: w~ = (0.3214, 0.6786, 0.0000)
+ROHE: 0.022450
+Evaluaciones: 83
+
+--- Nelder-Mead | semillas 1001-2000 ---
+  Iteracion  1  w~ = (0.286, 0.429, 0.286)  ROHE = 0.021758  tamano = 0.7071
+  Iteracion  2  w~ = (0.500, 0.500, 0.000)  ROHE = 0.022177  tamano = 1.225
+  Iteracion  3  w~ = (0.500, 0.500, 0.000)  ROHE = 0.022177  tamano = 1.118
+  Iteracion  4  w~ = (0.365, 0.603, 0.032)  ROHE = 0.022366  tamano = 1.298
+  Iteracion  5  w~ = (0.365, 0.603, 0.032)  ROHE = 0.022366  tamano = 0.8083
+  Iteracion  6  w~ = (0.350, 0.632, 0.017)  ROHE = 0.022393  tamano = 0.6596
+  Iteracion  7  w~ = (0.350, 0.632, 0.017)  ROHE = 0.022393  tamano = 0.5893
+  Iteracion  8  w~ = (0.350, 0.632, 0.017)  ROHE = 0.022393  tamano = 0.4819
+  Iteracion  9  w~ = (0.350, 0.632, 0.017)  ROHE = 0.022393  tamano = 0.4819
+  Iteracion 10  w~ = (0.353, 0.636, 0.011)  ROHE = 0.022411  tamano = 0.3765
+  Iteracion 11  w~ = (0.353, 0.636, 0.011)  ROHE = 0.022411  tamano = 0.3765
+  Iteracion 12  w~ = (0.313, 0.682, 0.005)  ROHE = 0.022435  tamano = 0.2994
+  Iteracion 13  w~ = (0.313, 0.682, 0.005)  ROHE = 0.022435  tamano = 0.2312
+  Iteracion 14  w~ = (0.313, 0.682, 0.005)  ROHE = 0.022435  tamano = 0.2312
+  Iteracion 15  w~ = (0.305, 0.694, 0.002)  ROHE = 0.022441  tamano = 0.2615
+  Iteracion 16  w~ = (0.305, 0.694, 0.002)  ROHE = 0.022441  tamano = 0.2615
+  Iteracion 17  w~ = (0.305, 0.694, 0.002)  ROHE = 0.022441  tamano = 0.2615
+  Iteracion 18  w~ = (0.305, 0.694, 0.002)  ROHE = 0.022441  tamano = 0.242
+  Iteracion 19  w~ = (0.323, 0.677, 0.000)  ROHE = 0.022446  tamano = 0.2158
+  Iteracion 20  w~ = (0.320, 0.677, 0.003)  ROHE = 0.022449  tamano = 0.1307
+  Iteracion 21  w~ = (0.320, 0.677, 0.003)  ROHE = 0.022449  tamano = 0.2331
+  Iteracion 22  w~ = (0.320, 0.677, 0.003)  ROHE = 0.022449  tamano = 0.1165
+  Iteracion 23  w~ = (0.320, 0.677, 0.003)  ROHE = 0.022449  tamano = 0.06535
+  Iteracion 24  w~ = (0.320, 0.677, 0.003)  ROHE = 0.022449  tamano = 0.06535
+  Iteracion 25  w~ = (0.320, 0.677, 0.003)  ROHE = 0.022449  tamano = 0.03268
+  Iteracion 26  w~ = (0.320, 0.677, 0.003)  ROHE = 0.022449  tamano = 0.01634
+  Iteracion 27  w~ = (0.320, 0.677, 0.003)  ROHE = 0.022449  tamano = 0.01634
+  Iteracion 28  w~ = (0.319, 0.678, 0.003)  ROHE = 0.022449  tamano = 0.01791
+El optimo es: w~ = (0.3194, 0.6781, 0.0026)
+ROHE: 0.022449
+Evaluaciones: 61
+
+--- Powell + seccion dorada | semillas 1001-2000 ---
+  Iteracion  1  w~ = (0.031, 0.965, 0.004)  ROHE = 0.022466  ciclo = 1
+  Iteracion  2  w~ = (0.031, 0.963, 0.006)  ROHE = 0.022468  ciclo = 2
+  Iteracion  3  w~ = (0.031, 0.963, 0.006)  ROHE = 0.022468  ciclo = 3
+El optimo es: w~ = (0.0313, 0.9631, 0.0056)
+ROHE: 0.022468
+Evaluaciones: 166
+
+--- Cauchy h=1e-4 | semillas 1001-2000 ---
+  Iteracion  1  w~ = (0.333, 0.333, 0.333)  ROHE = 0.021425  ||grad|| = 0.01765
+  Iteracion  2  w~ = (0.629, 0.235, 0.136)  ROHE = 0.021579  ||grad|| = 0.008444
+  Iteracion  3  w~ = (0.578, 0.253, 0.169)  ROHE = 0.021580  ||grad|| = 0.009545
+  sin mejora: el metodo se detiene
+El optimo es: w~ = (0.5778, 0.2529, 0.1693)
+ROHE: 0.021580
+Evaluaciones: 58
+
+--- Cauchy h=0.25 | semillas 1001-2000 ---
+  Iteracion  1  w~ = (0.333, 0.333, 0.333)  ROHE = 0.021425  ||grad|| = 0.0009294
+  Iteracion  2  w~ = (0.299, 0.589, 0.112)  ROHE = 0.022301  ||grad|| = 0.0005019
+  Iteracion  3  w~ = (0.287, 0.711, 0.002)  ROHE = 0.022429  ||grad|| = 0.000113
+  Iteracion  4  w~ = (0.315, 0.675, 0.009)  ROHE = 0.022436  ||grad|| = 4.966e-05
+  sin mejora: el metodo se detiene
+El optimo es: w~ = (0.3154, 0.6753, 0.0093)
+ROHE: 0.022436
+Evaluaciones: 77
+
+Archivo datos/E1_escenarios_semillas_2001-3000.csv: 600000 filas, 1000 escenarios (semillas 2001-3000)
+ROHE con pesos iguales (entrenamiento): 0.021254
+
+--- Hooke-Jeeves | semillas 2001-3000 ---
+  Iteracion  1  w~ = (0.250, 0.750, 0.000)  ROHE = 0.022372  Delta = 0.5
+  Iteracion  2  w~ = (0.250, 0.750, 0.000)  ROHE = 0.022372  Delta = 0.25
+  Iteracion  3  w~ = (0.125, 0.875, 0.000)  ROHE = 0.022377  Delta = 0.25
+  Iteracion  4  w~ = (0.125, 0.875, 0.000)  ROHE = 0.022377  Delta = 0.125
+  Iteracion  5  w~ = (0.133, 0.867, 0.000)  ROHE = 0.022380  Delta = 0.125
+  Iteracion  6  w~ = (0.133, 0.867, 0.000)  ROHE = 0.022380  Delta = 0.0625
+  Iteracion  7  w~ = (0.138, 0.862, 0.000)  ROHE = 0.022380  Delta = 0.0625
+  Iteracion  8  w~ = (0.138, 0.862, 0.000)  ROHE = 0.022380  Delta = 0.03125
+  Iteracion  9  w~ = (0.136, 0.864, 0.000)  ROHE = 0.022384  Delta = 0.03125
+  Iteracion 10  w~ = (0.136, 0.864, 0.000)  ROHE = 0.022384  Delta = 0.01562
+  Iteracion 11  w~ = (0.136, 0.864, 0.000)  ROHE = 0.022384  Delta = 0.007812
+El optimo es: w~ = (0.1356, 0.8644, 0.0000)
+ROHE: 0.022384
+Evaluaciones: 100
+
+--- Nelder-Mead | semillas 2001-3000 ---
+  Iteracion  1  w~ = (0.286, 0.429, 0.286)  ROHE = 0.021619  tamano = 0.7071
+  Iteracion  2  w~ = (0.500, 0.500, 0.000)  ROHE = 0.022076  tamano = 1.225
+  Iteracion  3  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022352  tamano = 1.5
+  Iteracion  4  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022352  tamano = 1.225
+  Iteracion  5  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022352  tamano = 1.118
+  Iteracion  6  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022352  tamano = 0.7244
+  Iteracion  7  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022352  tamano = 0.6872
+  Iteracion  8  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022352  tamano = 0.6364
+  Iteracion  9  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022352  tamano = 0.6364
+  Iteracion 10  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022352  tamano = 0.3736
+  Iteracion 11  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022352  tamano = 0.3516
+  Iteracion 12  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022352  tamano = 0.3516
+  Iteracion 13  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022352  tamano = 0.3516
+  Iteracion 14  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022352  tamano = 0.3516
+  Iteracion 15  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022352  tamano = 0.3516
+  Iteracion 16  w~ = (0.200, 0.800, 0.000)  ROHE = 0.022352  tamano = 0.3516
+  Iteracion 17  w~ = (0.139, 0.853, 0.009)  ROHE = 0.022356  tamano = 0.2192
+  Iteracion 18  w~ = (0.148, 0.847, 0.005)  ROHE = 0.022357  tamano = 0.09872
+  Iteracion 19  w~ = (0.144, 0.848, 0.007)  ROHE = 0.022362  tamano = 0.08791
+  Iteracion 20  w~ = (0.132, 0.860, 0.008)  ROHE = 0.022364  tamano = 0.07658
+  Iteracion 21  w~ = (0.132, 0.860, 0.008)  ROHE = 0.022364  tamano = 0.03829
+  Iteracion 22  w~ = (0.133, 0.861, 0.006)  ROHE = 0.022370  tamano = 0.04246
+  Iteracion 23  w~ = (0.129, 0.863, 0.008)  ROHE = 0.022371  tamano = 0.02957
+  Iteracion 24  w~ = (0.129, 0.863, 0.008)  ROHE = 0.022371  tamano = 0.02616
+  Iteracion 25  w~ = (0.125, 0.868, 0.007)  ROHE = 0.022371  tamano = 0.03867
+  Iteracion 26  w~ = (0.127, 0.866, 0.007)  ROHE = 0.022379  tamano = 0.02687
+  Iteracion 27  w~ = (0.127, 0.866, 0.007)  ROHE = 0.022379  tamano = 0.02481
+  Iteracion 28  w~ = (0.127, 0.866, 0.007)  ROHE = 0.022379  tamano = 0.02818
+  Iteracion 29  w~ = (0.127, 0.866, 0.007)  ROHE = 0.022379  tamano = 0.02818
+  Iteracion 30  w~ = (0.127, 0.866, 0.007)  ROHE = 0.022379  tamano = 0.01708
+  Iteracion 31  w~ = (0.127, 0.866, 0.007)  ROHE = 0.022379  tamano = 0.01648
+El optimo es: w~ = (0.1269, 0.8657, 0.0074)
+ROHE: 0.022379
+Evaluaciones: 66
+
+--- Powell + seccion dorada | semillas 2001-3000 ---
+  Iteracion  1  w~ = (0.005, 0.974, 0.022)  ROHE = 0.022313  ciclo = 1
+  Iteracion  2  w~ = (0.005, 0.993, 0.002)  ROHE = 0.022321  ciclo = 2
+  Iteracion  3  w~ = (0.005, 0.993, 0.002)  ROHE = 0.022321  ciclo = 3
+El optimo es: w~ = (0.0047, 0.9930, 0.0023)
+ROHE: 0.022321
+Evaluaciones: 166
+
+--- Cauchy h=1e-4 | semillas 2001-3000 ---
+  Iteracion  1  w~ = (0.333, 0.333, 0.333)  ROHE = 0.021254  ||grad|| = 0.02703
+  sin mejora: el metodo se detiene
+El optimo es: w~ = (0.3333, 0.3333, 0.3333)
+ROHE: 0.021254
+Evaluaciones: 20
+
+--- Cauchy h=0.25 | semillas 2001-3000 ---
+  Iteracion  1  w~ = (0.333, 0.333, 0.333)  ROHE = 0.021254  ||grad|| = 0.0008365
+  Iteracion  2  w~ = (0.249, 0.600, 0.151)  ROHE = 0.022153  ||grad|| = 0.000519
+  Iteracion  3  w~ = (0.259, 0.739, 0.002)  ROHE = 0.022342  ||grad|| = 9.315e-05
+  sin mejora: el metodo se detiene
+El optimo es: w~ = (0.2591, 0.7394, 0.0015)
+ROHE: 0.022342
+Evaluaciones: 58
+
+
+=====================================================================================================================
+TABLA DEL EXPERIMENTO 1 (inicio w0 = (1, 1, 1); validacion: semillas 10001-11000)
+=====================================================================================================================
+Semillas   Algoritmo                  w1(u)   w2(r)   w3(v)   ROHE ent   %vs ig.   ROHE val   %vs CUR   Fallas  Evals   Tiempo
+---------------------------------------------------------------------------------------------------------------------
+1-1000     Hooke-Jeeves              0.2481  0.7519  0.0000   0.022165    +5.31%   0.022382    +4.51%    9.336     82    2.30s
+1-1000     Nelder-Mead               0.1999  0.8001  0.0000   0.022145    +5.21%   0.022371    +4.45%    9.337     62    1.92s
+1-1000     Powell + seccion dorada   0.0265  0.9718  0.0017   0.022149    +5.23%   0.022376    +4.48%    9.235    226    7.91s
+1-1000     Cauchy h=1e-4             0.3333  0.3333  0.3333   0.021048    +0.00%   0.021389    -0.13%   11.563     20    0.74s
+1-1000     Cauchy h=0.25             0.2486  0.7496  0.0019   0.022165    +5.31%   0.022382    +4.51%    9.334     96    2.93s
+1001-2000  Hooke-Jeeves              0.3214  0.6786  0.0000   0.022450    +4.79%   0.022378    +4.49%    9.409     83    2.31s
+1001-2000  Nelder-Mead               0.3194  0.6781  0.0026   0.022449    +4.78%   0.022384    +4.51%    9.390     61    1.69s
+1001-2000  Powell + seccion dorada   0.0313  0.9631  0.0056   0.022468    +4.87%   0.022379    +4.49%    9.238    166    4.61s
+1001-2000  Cauchy h=1e-4             0.5778  0.2529  0.1693   0.021580    +0.72%   0.021549    +0.62%   11.706     58    1.66s
+1001-2000  Cauchy h=0.25             0.3154  0.6753  0.0093   0.022436    +4.72%   0.022382    +4.50%    9.369     77    2.17s
+2001-3000  Hooke-Jeeves              0.1356  0.8644  0.0000   0.022384    +5.32%   0.022404    +4.61%    9.216    100    2.81s
+2001-3000  Nelder-Mead               0.1269  0.8657  0.0074   0.022379    +5.29%   0.022411    +4.64%    9.195     66    2.05s
+2001-3000  Powell + seccion dorada   0.0047  0.9930  0.0023   0.022321    +5.02%   0.022371    +4.45%    9.242    166    5.98s
+2001-3000  Cauchy h=1e-4             0.3333  0.3333  0.3333   0.021254    +0.00%   0.021389    -0.13%   11.563     20    0.68s
+2001-3000  Cauchy h=0.25             0.2591  0.7394  0.0015   0.022342    +5.12%   0.022382    +4.51%    9.317     58    2.06s
+---------------------------------------------------------------------------------------------------------------------
+Referencias en validacion: C.U.R. ROHE = 0.021417, fallas = 12.312 | pesos iguales ROHE = 0.021389, fallas = 11.563
+
+Promedio (desviacion estandar) de los pesos en las 3 semillas:
+Hooke-Jeeves             w1 = 0.235 (0.094)  w2 = 0.765 (0.094)  w3 = 0.000 (0.000)
+Nelder-Mead              w1 = 0.215 (0.097)  w2 = 0.781 (0.095)  w3 = 0.003 (0.004)
+Powell + seccion dorada  w1 = 0.021 (0.014)  w2 = 0.976 (0.015)  w3 = 0.003 (0.002)
+Cauchy h=1e-4            w1 = 0.415 (0.141)  w2 = 0.307 (0.046)  w3 = 0.279 (0.095)
+Cauchy h=0.25            w1 = 0.274 (0.036)  w2 = 0.721 (0.040)  w3 = 0.004 (0.004)
+
+Tabla guardada en resultados/E1_tabla_resultados.csv

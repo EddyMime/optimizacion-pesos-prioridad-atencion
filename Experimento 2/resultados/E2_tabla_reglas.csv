@@ -1,0 +1,7 @@
+regla,rohe_val,fallas_val,tareas_val
+C.U.R. (Fleet-DAgger),4.970683,4.3640,22860.28
+Fleet-EnsembleDAgger (U.C.),4.970676,4.4110,22860.24
+Random,4.970837,3.6650,22860.89
+Constraint (C),7.952546,2557.4680,10241.64
+FIFO (ThriftyDAgger),4.970818,3.6760,22860.90
+Pesos iguales,4.970945,3.1410,22861.36

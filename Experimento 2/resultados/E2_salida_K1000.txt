@@ -1,0 +1,269 @@
+Experimento 2: Pesos optimizados contra las reglas de Fleet-DAgger.
+Algoritmos: Hooke-Jeeves, Nelder-Mead, Powell + seccion dorada y Cauchy.
+Parametros: N = 100, M = 10, T = 10000, t_T = 5, t_R = 5, theta = 0.85
+
+Hilos de OpenMP: 12
+Punto inicial: (1, 1, 1); K = 1000 escenarios por juego
+
+Validacion C.U.R. (Fleet-DAgger)        ROHE = 4.970683  fallas = 4.364  tareas = 22860.3
+Validacion Fleet-EnsembleDAgger (U.C.)  ROHE = 4.970676  fallas = 4.411  tareas = 22860.2
+Validacion Random                       ROHE = 4.970837  fallas = 3.665  tareas = 22860.9
+Validacion Constraint (C)               ROHE = 7.952546  fallas = 2557.468  tareas = 10241.6
+Validacion FIFO (ThriftyDAgger)         ROHE = 4.970818  fallas = 3.676  tareas = 22860.9
+Validacion Pesos iguales                ROHE = 4.970945  fallas = 3.141  tareas = 22861.4
+
+=== Semillas 1-1000: ROHE con pesos iguales = 4.969990 ===
+
+--- Hooke-Jeeves | semillas 1-1000 ---
+  Iteracion  1  w~ = (0.053, 0.474, 0.474)  ROHE = 4.970139  Delta = 0.5
+  Iteracion  2  w~ = (0.053, 0.474, 0.474)  ROHE = 4.970139  Delta = 0.25
+  Iteracion  3  w~ = (0.051, 0.462, 0.487)  ROHE = 4.970140  Delta = 0.25
+  Iteracion  4  w~ = (0.051, 0.462, 0.487)  ROHE = 4.970140  Delta = 0.125
+  Iteracion  5  w~ = (0.062, 0.463, 0.475)  ROHE = 4.970143  Delta = 0.125
+  Iteracion  6  w~ = (0.062, 0.463, 0.475)  ROHE = 4.970143  Delta = 0.0625
+  Iteracion  7  w~ = (0.062, 0.463, 0.475)  ROHE = 4.970143  Delta = 0.03125
+  Iteracion  8  w~ = (0.062, 0.461, 0.477)  ROHE = 4.970145  Delta = 0.03125
+  Iteracion  9  w~ = (0.062, 0.461, 0.477)  ROHE = 4.970145  Delta = 0.01562
+  Iteracion 10  w~ = (0.062, 0.461, 0.478)  ROHE = 4.970146  Delta = 0.01562
+  Iteracion 11  w~ = (0.062, 0.461, 0.478)  ROHE = 4.970146  Delta = 0.007812
+El optimo es: w~ = (0.0618, 0.4606, 0.4776)
+ROHE: 4.970146 | fallas en validacion: 2.395 (45.1% menos que C.U.R.)
+Evaluaciones: 113 | tiempo: 91 s
+
+--- Nelder-Mead | semillas 1-1000 ---
+  Iteracion  1  w~ = (0.286, 0.429, 0.286)  ROHE = 4.970080  tamano = 0.7071
+  Iteracion  2  w~ = (0.000, 0.500, 0.500)  ROHE = 4.970123  tamano = 1.225
+  Iteracion  3  w~ = (0.091, 0.455, 0.455)  ROHE = 4.970132  tamano = 0.9574
+  Iteracion  4  w~ = (0.091, 0.455, 0.455)  ROHE = 4.970132  tamano = 0.9574
+  Iteracion  5  w~ = (0.091, 0.455, 0.455)  ROHE = 4.970132  tamano = 0.7391
+  Iteracion  6  w~ = (0.091, 0.455, 0.455)  ROHE = 4.970132  tamano = 0.7577
+  Iteracion  7  w~ = (0.091, 0.455, 0.455)  ROHE = 4.970132  tamano = 0.7577
+  Iteracion  8  w~ = (0.091, 0.455, 0.455)  ROHE = 4.970132  tamano = 0.7577
+  Iteracion  9  w~ = (0.091, 0.455, 0.455)  ROHE = 4.970132  tamano = 0.7577
+  Iteracion 10  w~ = (0.013, 0.523, 0.464)  ROHE = 4.970133  tamano = 0.4526
+  Iteracion 11  w~ = (0.057, 0.496, 0.447)  ROHE = 4.970138  tamano = 0.3788
+  Iteracion 12  w~ = (0.057, 0.496, 0.447)  ROHE = 4.970138  tamano = 0.1894
+  Iteracion 13  w~ = (0.057, 0.496, 0.447)  ROHE = 4.970138  tamano = 0.1894
+  Iteracion 14  w~ = (0.057, 0.496, 0.447)  ROHE = 4.970138  tamano = 0.1894
+  Iteracion 15  w~ = (0.057, 0.496, 0.447)  ROHE = 4.970138  tamano = 0.09471
+  Iteracion 16  w~ = (0.057, 0.496, 0.447)  ROHE = 4.970138  tamano = 0.09471
+  Iteracion 17  w~ = (0.057, 0.496, 0.447)  ROHE = 4.970138  tamano = 0.04735
+  Iteracion 18  w~ = (0.057, 0.496, 0.447)  ROHE = 4.970138  tamano = 0.03388
+  Iteracion 19  w~ = (0.057, 0.496, 0.447)  ROHE = 4.970138  tamano = 0.03244
+  Iteracion 20  w~ = (0.057, 0.496, 0.447)  ROHE = 4.970138  tamano = 0.03244
+  Iteracion 21  w~ = (0.057, 0.496, 0.447)  ROHE = 4.970138  tamano = 0.02574
+  Iteracion 22  w~ = (0.058, 0.495, 0.447)  ROHE = 4.970138  tamano = 0.02546
+  Iteracion 23  w~ = (0.055, 0.495, 0.449)  ROHE = 4.970138  tamano = 0.01827
+  Iteracion 24  w~ = (0.058, 0.490, 0.451)  ROHE = 4.970141  tamano = 0.03068
+  Iteracion 25  w~ = (0.057, 0.491, 0.452)  ROHE = 4.970142  tamano = 0.02495
+  Iteracion 26  w~ = (0.056, 0.489, 0.455)  ROHE = 4.970142  tamano = 0.03355
+  Iteracion 27  w~ = (0.056, 0.489, 0.455)  ROHE = 4.970142  tamano = 0.02093
+  Iteracion 28  w~ = (0.058, 0.488, 0.454)  ROHE = 4.970143  tamano = 0.01949
+  Iteracion 29  w~ = (0.058, 0.488, 0.454)  ROHE = 4.970143  tamano = 0.009747
+El optimo es: w~ = (0.0582, 0.4877, 0.4541)
+ROHE: 4.970143 | fallas en validacion: 2.427 (44.4% menos que C.U.R.)
+Evaluaciones: 65 | tiempo: 52 s
+
+--- Powell + seccion dorada | semillas 1-1000 ---
+  Iteracion  1  w~ = (0.094, 0.668, 0.239)  ROHE = 4.970135  ciclo = 1
+  Iteracion  2  w~ = (0.118, 0.821, 0.061)  ROHE = 4.970143  ciclo = 2
+  Iteracion  3  w~ = (0.117, 0.821, 0.061)  ROHE = 4.970145  ciclo = 3
+  Iteracion  4  w~ = (0.117, 0.821, 0.061)  ROHE = 4.970145  ciclo = 4
+El optimo es: w~ = (0.1173, 0.8214, 0.0613)
+ROHE: 4.970145 | fallas en validacion: 2.338 (46.4% menos que C.U.R.)
+Evaluaciones: 225 | tiempo: 181 s
+
+--- Cauchy h=1e-4 | semillas 1-1000 ---
+  Iteracion  1  w~ = (0.333, 0.333, 0.333)  ROHE = 4.969990  ||grad|| = 0.002149
+  Iteracion  2  w~ = (0.272, 0.281, 0.447)  ROHE = 4.970023  ||grad|| = 0.001385
+  sin mejora: el metodo se detiene
+El optimo es: w~ = (0.2722, 0.2812, 0.4465)
+ROHE: 4.970023 | fallas en validacion: 3.086 (29.3% menos que C.U.R.)
+Evaluaciones: 39 | tiempo: 31 s
+
+--- Cauchy h=0.25 | semillas 1-1000 ---
+  Iteracion  1  w~ = (0.333, 0.333, 0.333)  ROHE = 4.969990  ||grad|| = 0.0004425
+  Iteracion  2  w~ = (0.210, 0.458, 0.331)  ROHE = 4.970128  ||grad|| = 9.22e-05
+  Iteracion  3  w~ = (0.020, 0.605, 0.375)  ROHE = 4.970133  ||grad|| = 1.171e-05
+  sin mejora: el metodo se detiene
+El optimo es: w~ = (0.0200, 0.6046, 0.3754)
+ROHE: 4.970133 | fallas en validacion: 2.348 (46.2% menos que C.U.R.)
+Evaluaciones: 58 | tiempo: 46 s
+
+=== Semillas 1001-2000: ROHE con pesos iguales = 4.970723 ===
+
+--- Hooke-Jeeves | semillas 1001-2000 ---
+  Iteracion  1  w~ = (0.000, 0.545, 0.455)  ROHE = 4.970902  Delta = 0.5
+  Iteracion  2  w~ = (0.000, 0.545, 0.455)  ROHE = 4.970902  Delta = 0.25
+  Iteracion  3  w~ = (0.000, 0.545, 0.455)  ROHE = 4.970902  Delta = 0.125
+  Iteracion  4  w~ = (0.000, 0.545, 0.455)  ROHE = 4.970902  Delta = 0.0625
+  Iteracion  5  w~ = (0.010, 0.546, 0.443)  ROHE = 4.970915  Delta = 0.0625
+  Iteracion  6  w~ = (0.010, 0.546, 0.443)  ROHE = 4.970915  Delta = 0.03125
+  Iteracion  7  w~ = (0.010, 0.547, 0.443)  ROHE = 4.970915  Delta = 0.03125
+  Iteracion  8  w~ = (0.010, 0.547, 0.443)  ROHE = 4.970915  Delta = 0.01562
+  Iteracion  9  w~ = (0.010, 0.547, 0.443)  ROHE = 4.970915  Delta = 0.007812
+El optimo es: w~ = (0.0104, 0.5469, 0.4427)
+ROHE: 4.970915 | fallas en validacion: 2.366 (45.8% menos que C.U.R.)
+Evaluaciones: 101 | tiempo: 80 s
+
+--- Nelder-Mead | semillas 1001-2000 ---
+  Iteracion  1  w~ = (0.286, 0.429, 0.286)  ROHE = 4.970804  tamano = 0.7071
+  Iteracion  2  w~ = (0.000, 0.500, 0.500)  ROHE = 4.970895  tamano = 1.225
+  Iteracion  3  w~ = (0.000, 0.500, 0.500)  ROHE = 4.970895  tamano = 1.225
+  Iteracion  4  w~ = (0.000, 0.500, 0.500)  ROHE = 4.970895  tamano = 1.118
+  Iteracion  5  w~ = (0.000, 0.500, 0.500)  ROHE = 4.970895  tamano = 0.7638
+  Iteracion  6  w~ = (0.000, 0.500, 0.500)  ROHE = 4.970895  tamano = 0.7638
+  Iteracion  7  w~ = (0.000, 0.500, 0.500)  ROHE = 4.970895  tamano = 0.7638
+  Iteracion  8  w~ = (0.010, 0.550, 0.439)  ROHE = 4.970913  tamano = 0.2984
+  Iteracion  9  w~ = (0.010, 0.550, 0.439)  ROHE = 4.970913  tamano = 0.4198
+  Iteracion 10  w~ = (0.010, 0.550, 0.439)  ROHE = 4.970913  tamano = 0.4198
+  Iteracion 11  w~ = (0.010, 0.550, 0.439)  ROHE = 4.970913  tamano = 0.2099
+  Iteracion 12  w~ = (0.010, 0.550, 0.439)  ROHE = 4.970913  tamano = 0.1516
+  Iteracion 13  w~ = (0.010, 0.550, 0.439)  ROHE = 4.970913  tamano = 0.1516
+  Iteracion 14  w~ = (0.010, 0.550, 0.439)  ROHE = 4.970913  tamano = 0.07578
+  Iteracion 15  w~ = (0.010, 0.550, 0.439)  ROHE = 4.970913  tamano = 0.07578
+  Iteracion 16  w~ = (0.010, 0.550, 0.439)  ROHE = 4.970913  tamano = 0.07578
+  Iteracion 17  w~ = (0.010, 0.550, 0.439)  ROHE = 4.970913  tamano = 0.07578
+  Iteracion 18  w~ = (0.010, 0.550, 0.439)  ROHE = 4.970913  tamano = 0.07578
+  Iteracion 19  w~ = (0.010, 0.550, 0.439)  ROHE = 4.970913  tamano = 0.0537
+  Iteracion 20  w~ = (0.010, 0.550, 0.439)  ROHE = 4.970913  tamano = 0.05033
+  Iteracion 21  w~ = (0.010, 0.545, 0.445)  ROHE = 4.970914  tamano = 0.02516
+  Iteracion 22  w~ = (0.010, 0.545, 0.445)  ROHE = 4.970914  tamano = 0.02516
+  Iteracion 23  w~ = (0.010, 0.545, 0.445)  ROHE = 4.970914  tamano = 0.02516
+  Iteracion 24  w~ = (0.010, 0.545, 0.445)  ROHE = 4.970914  tamano = 0.02516
+  Iteracion 25  w~ = (0.010, 0.548, 0.442)  ROHE = 4.970915  tamano = 0.01543
+  Iteracion 26  w~ = (0.010, 0.546, 0.443)  ROHE = 4.970915  tamano = 0.007713
+El optimo es: w~ = (0.0104, 0.5463, 0.4433)
+ROHE: 4.970915 | fallas en validacion: 2.365 (45.8% menos que C.U.R.)
+Evaluaciones: 60 | tiempo: 48 s
+
+--- Powell + seccion dorada | semillas 1001-2000 ---
+  Iteracion  1  w~ = (0.098, 0.488, 0.413)  ROHE = 4.970896  ciclo = 1
+  Iteracion  2  w~ = (0.015, 0.591, 0.394)  ROHE = 4.970904  ciclo = 2
+  Iteracion  3  w~ = (0.011, 0.548, 0.441)  ROHE = 4.970912  ciclo = 3
+  Iteracion  4  w~ = (0.012, 0.546, 0.442)  ROHE = 4.970913  ciclo = 4
+  Iteracion  5  w~ = (0.012, 0.546, 0.442)  ROHE = 4.970913  ciclo = 5
+El optimo es: w~ = (0.0122, 0.5461, 0.4418)
+ROHE: 4.970913 | fallas en validacion: 2.355 (46.0% menos que C.U.R.)
+Evaluaciones: 286 | tiempo: 229 s
+
+--- Cauchy h=1e-4 | semillas 1001-2000 ---
+  Iteracion  1  w~ = (0.333, 0.333, 0.333)  ROHE = 4.970723  ||grad|| = 8.027e-05
+  Iteracion  2  w~ = (0.107, 0.560, 0.333)  ROHE = 4.970894  ||grad|| = 0.002115
+  Iteracion  3  w~ = (0.117, 0.554, 0.330)  ROHE = 4.970897  ||grad|| = 0.002171
+  sin mejora: el metodo se detiene
+El optimo es: w~ = (0.1168, 0.5536, 0.3296)
+ROHE: 4.970897 | fallas en validacion: 2.371 (45.7% menos que C.U.R.)
+Evaluaciones: 58 | tiempo: 46 s
+
+--- Cauchy h=0.25 | semillas 1001-2000 ---
+  Iteracion  1  w~ = (0.333, 0.333, 0.333)  ROHE = 4.970723  ||grad|| = 0.0003713
+  Iteracion  2  w~ = (0.117, 0.555, 0.328)  ROHE = 4.970897  ||grad|| = 2.558e-05
+  Iteracion  3  w~ = (0.016, 0.720, 0.264)  ROHE = 4.970902  ||grad|| = 2.15e-05
+  sin mejora: el metodo se detiene
+El optimo es: w~ = (0.0159, 0.7198, 0.2643)
+ROHE: 4.970902 | fallas en validacion: 2.349 (46.2% menos que C.U.R.)
+Evaluaciones: 58 | tiempo: 46 s
+
+=== Semillas 2001-3000: ROHE con pesos iguales = 4.972574 ===
+
+--- Hooke-Jeeves | semillas 2001-3000 ---
+  Iteracion  1  w~ = (0.125, 0.500, 0.375)  ROHE = 4.972726  Delta = 0.5
+  Iteracion  2  w~ = (0.125, 0.500, 0.375)  ROHE = 4.972726  Delta = 0.25
+  Iteracion  3  w~ = (0.125, 0.500, 0.375)  ROHE = 4.972726  Delta = 0.125
+  Iteracion  4  w~ = (0.125, 0.500, 0.375)  ROHE = 4.972726  Delta = 0.0625
+  Iteracion  5  w~ = (0.125, 0.500, 0.375)  ROHE = 4.972726  Delta = 0.03125
+  Iteracion  6  w~ = (0.125, 0.500, 0.375)  ROHE = 4.972726  Delta = 0.01562
+  Iteracion  7  w~ = (0.125, 0.500, 0.375)  ROHE = 4.972726  Delta = 0.007812
+El optimo es: w~ = (0.1250, 0.5000, 0.3750)
+ROHE: 4.972726 | fallas en validacion: 2.385 (45.3% menos que C.U.R.)
+Evaluaciones: 54 | tiempo: 44 s
+
+--- Nelder-Mead | semillas 2001-3000 ---
+  Iteracion  1  w~ = (0.286, 0.429, 0.286)  ROHE = 4.972671  tamano = 0.7071
+  Iteracion  2  w~ = (0.000, 0.500, 0.500)  ROHE = 4.972718  tamano = 1.225
+  Iteracion  3  w~ = (0.000, 0.500, 0.500)  ROHE = 4.972718  tamano = 1.225
+  Iteracion  4  w~ = (0.000, 0.500, 0.500)  ROHE = 4.972718  tamano = 1.118
+  Iteracion  5  w~ = (0.000, 0.500, 0.500)  ROHE = 4.972718  tamano = 0.7638
+  Iteracion  6  w~ = (0.000, 0.500, 0.500)  ROHE = 4.972718  tamano = 0.7638
+  Iteracion  7  w~ = (0.000, 0.500, 0.500)  ROHE = 4.972718  tamano = 0.7638
+  Iteracion  8  w~ = (0.062, 0.534, 0.405)  ROHE = 4.972723  tamano = 0.6608
+  Iteracion  9  w~ = (0.091, 0.428, 0.481)  ROHE = 4.972728  tamano = 0.8134
+  Iteracion 10  w~ = (0.091, 0.428, 0.481)  ROHE = 4.972728  tamano = 0.4067
+  Iteracion 11  w~ = (0.091, 0.428, 0.481)  ROHE = 4.972728  tamano = 0.4067
+  Iteracion 12  w~ = (0.085, 0.455, 0.460)  ROHE = 4.972730  tamano = 0.1365
+  Iteracion 13  w~ = (0.112, 0.422, 0.466)  ROHE = 4.972733  tamano = 0.1683
+  Iteracion 14  w~ = (0.112, 0.422, 0.466)  ROHE = 4.972733  tamano = 0.08416
+  Iteracion 15  w~ = (0.110, 0.421, 0.470)  ROHE = 4.972735  tamano = 0.09666
+  Iteracion 16  w~ = (0.110, 0.421, 0.470)  ROHE = 4.972735  tamano = 0.04833
+  Iteracion 17  w~ = (0.110, 0.421, 0.470)  ROHE = 4.972735  tamano = 0.02416
+  Iteracion 18  w~ = (0.110, 0.421, 0.470)  ROHE = 4.972735  tamano = 0.01605
+  Iteracion 19  w~ = (0.110, 0.421, 0.470)  ROHE = 4.972735  tamano = 0.01605
+  Iteracion 20  w~ = (0.110, 0.421, 0.470)  ROHE = 4.972735  tamano = 0.007624
+El optimo es: w~ = (0.1096, 0.4205, 0.4699)
+ROHE: 4.972735 | fallas en validacion: 2.408 (44.8% menos que C.U.R.)
+Evaluaciones: 53 | tiempo: 43 s
+
+--- Powell + seccion dorada | semillas 2001-3000 ---
+  Iteracion  1  w~ = (0.088, 0.491, 0.421)  ROHE = 4.972735  ciclo = 1
+  Iteracion  2  w~ = (0.088, 0.491, 0.421)  ROHE = 4.972735  ciclo = 2
+El optimo es: w~ = (0.0877, 0.4910, 0.4213)
+ROHE: 4.972735 | fallas en validacion: 2.363 (45.9% menos que C.U.R.)
+Evaluaciones: 105 | tiempo: 84 s
+
+--- Cauchy h=1e-4 | semillas 2001-3000 ---
+  Iteracion  1  w~ = (0.333, 0.333, 0.333)  ROHE = 4.972574  ||grad|| = 0.00903
+  Iteracion  2  w~ = (0.334, 0.332, 0.333)  ROHE = 4.972577  ||grad|| = 0.007735
+  Iteracion  3  w~ = (0.125, 0.542, 0.333)  ROHE = 4.972723  ||grad|| = 0.0005689
+  Iteracion  4  w~ = (0.127, 0.513, 0.360)  ROHE = 4.972724  ||grad|| = 0.001721
+  sin mejora: el metodo se detiene
+El optimo es: w~ = (0.1274, 0.5127, 0.3599)
+ROHE: 4.972724 | fallas en validacion: 2.385 (45.3% menos que C.U.R.)
+Evaluaciones: 77 | tiempo: 61 s
+
+--- Cauchy h=0.25 | semillas 2001-3000 ---
+  Iteracion  1  w~ = (0.333, 0.333, 0.333)  ROHE = 4.972574  ||grad|| = 0.000424
+  Iteracion  2  w~ = (0.139, 0.540, 0.321)  ROHE = 4.972723  ||grad|| = 4.444e-05
+  Iteracion  3  w~ = (0.069, 0.585, 0.347)  ROHE = 4.972723  ||grad|| = 3.73e-05
+  Iteracion  4  w~ = (0.096, 0.534, 0.370)  ROHE = 4.972725  ||grad|| = 5.148e-05
+  Iteracion  5  w~ = (0.055, 0.405, 0.539)  ROHE = 4.972726  ||grad|| = 5.813e-05
+  Iteracion  6  w~ = (0.059, 0.329, 0.612)  ROHE = 4.972727  ||grad|| = 9.153e-05
+  Iteracion  7  w~ = (0.112, 0.421, 0.467)  ROHE = 4.972732  ||grad|| = 6.895e-05
+  sin mejora: el metodo se detiene
+El optimo es: w~ = (0.1119, 0.4207, 0.4674)
+ROHE: 4.972732 | fallas en validacion: 2.391 (45.2% menos que C.U.R.)
+Evaluaciones: 134 | tiempo: 107 s
+
+
+=====================================================================================================================
+TABLA DEL EXPERIMENTO 2 (Fleet-DAgger; inicio (1, 1, 1); K = 1000; validacion: semillas 10001-11000)
+=====================================================================================================================
+Semillas   Algoritmo                  w1(u)   w2(r)   w3(v)   ROHE val   Fallas     -%CUR    -%U.C.    -%FIFO     p(CUR)  Evals  Tiempo
+---------------------------------------------------------------------------------------------------------------------
+1-1000     Hooke-Jeeves              0.0618  0.4606  0.4776    4.97109    2.395     45.1%     45.7%     34.8%   1.08e-96    113     91s
+1-1000     Nelder-Mead               0.0582  0.4877  0.4541    4.97107    2.427     44.4%     45.0%     34.0%   1.25e-92     65     52s
+1-1000     Powell + seccion dorada   0.1173  0.8214  0.0613    4.97110    2.338     46.4%     47.0%     36.4%  3.96e-100    225    181s
+1-1000     Cauchy h=1e-4             0.2722  0.2812  0.4465    4.97096    3.086     29.3%     30.0%     16.1%   7.48e-63     39     31s
+1-1000     Cauchy h=0.25             0.0200  0.6046  0.3754    4.97108    2.348     46.2%     46.8%     36.1%   7.13e-96     58     46s
+1001-2000  Hooke-Jeeves              0.0104  0.5469  0.4427    4.97108    2.366     45.8%     46.4%     35.6%   2.04e-94    101     80s
+1001-2000  Nelder-Mead               0.0104  0.5463  0.4433    4.97108    2.365     45.8%     46.4%     35.7%   1.99e-94     60     48s
+1001-2000  Powell + seccion dorada   0.0122  0.5461  0.4418    4.97108    2.355     46.0%     46.6%     35.9%   1.22e-94    286    229s
+1001-2000  Cauchy h=1e-4             0.1168  0.5536  0.3296    4.97108    2.371     45.7%     46.2%     35.5%   7.11e-99     58     46s
+1001-2000  Cauchy h=0.25             0.0159  0.7198  0.2643    4.97108    2.349     46.2%     46.7%     36.1%   2.63e-96     58     46s
+2001-3000  Hooke-Jeeves              0.1250  0.5000  0.3750    4.97108    2.385     45.3%     45.9%     35.1%   1.92e-95     54     44s
+2001-3000  Nelder-Mead               0.1096  0.4205  0.4699    4.97109    2.408     44.8%     45.4%     34.5%   1.96e-94     53     43s
+2001-3000  Powell + seccion dorada   0.0877  0.4910  0.4213    4.97110    2.363     45.9%     46.4%     35.7%   1.52e-98    105     84s
+2001-3000  Cauchy h=1e-4             0.1274  0.5127  0.3599    4.97108    2.385     45.3%     45.9%     35.1%   1.03e-95     77     61s
+2001-3000  Cauchy h=0.25             0.1119  0.4207  0.4674    4.97109    2.391     45.2%     45.8%     35.0%   1.37e-95    134    107s
+---------------------------------------------------------------------------------------------------------------------
+(-%CUR = porcentaje de fallas menos que C.U.R.; p(CUR) = prueba de Wilcoxon pareada por escenario)
+
+Reglas fijas en validacion:
+  C.U.R. (Fleet-DAgger)        ROHE = 4.970683  fallas =    4.364  tareas = 22860.3
+  Fleet-EnsembleDAgger (U.C.)  ROHE = 4.970676  fallas =    4.411  tareas = 22860.2
+  Random                       ROHE = 4.970837  fallas =    3.665  tareas = 22860.9
+  Constraint (C)               ROHE = 7.952546  fallas = 2557.468  tareas = 10241.6
+  FIFO (ThriftyDAgger)         ROHE = 4.970818  fallas =    3.676  tareas = 22860.9
+  Pesos iguales                ROHE = 4.970945  fallas =    3.141  tareas = 22861.4
+
+Tablas guardadas en resultados/E2_tabla_algoritmos.csv y resultados/E2_tabla_reglas.csv
