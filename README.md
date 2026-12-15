@@ -5,7 +5,7 @@ Instituto de Investigaciones en Inteligencia Artificial, Universidad Veracruzana
 
 En este repositorio guardo los programas, los datos y los resultados de mi proyecto de optimización. El escenario es una flota de robots simulados con un solo operador humano (por ejemplo, alguien con un visor de realidad virtual) que tiene que decidir a qué robot ayudar primero. Cada robot que pide ayuda recibe una prioridad
 
-$$P_i = \tilde w_1\,u_i + \tilde w_2\,r_i + \tilde w_3\,v_i ,$$
+$$P_i = \tilde w_1 u_i + \tilde w_2 r_i + \tilde w_3 v_i ,$$
 
 donde $u_i$ es la incertidumbre, $r_i$ el riesgo y $v_i$ la urgencia (cuánto lleva esperando). Los pesos se normalizan, $\tilde w_j = |w_j| / \sum |w|$, y lo que busco son los pesos que maximizan el ROHE (*Return on Human Effort*, Hoque et al., CoRL 2022):
 
@@ -24,9 +24,9 @@ Todos arrancan en $\mathbf w^{(0)} = (1, 1, 1)$.
 
 **Experimento 1.** Flota de $N = 10$ robots y $M = 1$ operador (la proporción 10:1 de Fleet-DAgger), $T = 1000$ pasos, $t_T = 10$, $t_R = 20$, $\theta = 0.85$. Uso tres juegos de 1000 escenarios para entrenar (semillas 1–1000, 1001–2000 y 2001–3000) y 1000 escenarios nuevos para validar (semillas 10001–11000).
 
-**Experimento 2.** Los parámetros exactos de Fleet-DAgger: $N = 100$, $M = 10$, $T = 10\,000$, $t_T = 5$, $t_R = 5$ y el tiempo humano en cientos de pasos. Comparo los pesos optimizados contra las reglas de Fleet-DAgger (C.U.R., Fleet-EnsembleDAgger U.C., Random, Constraint), contra FIFO (ThriftyDAgger) y contra pesos iguales, y cuento cuántas fallas tienen de menos. La diferencia en fallas la pruebo con Wilcoxon pareado por escenario.
+**Experimento 2.** Los parámetros exactos de Fleet-DAgger: $N = 100$, $M = 10$, $T = 10 000$, $t_T = 5$, $t_R = 5$ y el tiempo humano en cientos de pasos. Comparo los pesos optimizados contra las reglas de Fleet-DAgger (C.U.R., Fleet-EnsembleDAgger U.C., Random, Constraint), contra FIFO (ThriftyDAgger) y contra pesos iguales, y cuento cuántas fallas tienen de menos. La diferencia en fallas la pruebo con Wilcoxon pareado por escenario.
 
-En los dos experimentos, cada tarea tiene $u, r \sim U(0,1)$, una duración de 20 a 60 pasos y una falla geométrica con probabilidad $0.02\,r$ por paso de espera. La urgencia no es un dato: se calcula mientras el robot espera, como $v = \min(1, \text{espera}/40)$.
+En los dos experimentos, cada tarea tiene $u, r \sim U(0,1)$, una duración de 20 a 60 pasos y una falla geométrica con probabilidad $0.02 r$ por paso de espera. La urgencia no es un dato: se calcula mientras el robot espera, como $v = \min(1, \text{espera}/40)$.
 
 ## Estructura
 
