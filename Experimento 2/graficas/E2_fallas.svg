@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="490" viewBox="0 0 1200 490" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="40.0" y="32.0" font-size="17" text-anchor="start" fill="#222" >Experimento 2 (parámetros de Fleet-DAgger): fallas en validación</text>
+<text x="258.0" y="74.0" font-size="13" text-anchor="end" fill="#222" >C.U.R. (Fleet-DAgger)</text>
+<circle cx="1057.3" cy="70.0" r="5.5" fill="#999" stroke="white"/>
+<text x="258.0" y="104.0" font-size="13" text-anchor="end" fill="#222" >Fleet-EnsembleDAgger (U.C.)</text>
+<circle cx="1074.5" cy="100.0" r="5.5" fill="#999" stroke="white"/>
+<text x="258.0" y="134.0" font-size="13" text-anchor="end" fill="#222" >Random</text>
+<circle cx="801.4" cy="130.0" r="5.5" fill="#999" stroke="white"/>
+<text x="258.0" y="164.0" font-size="13" text-anchor="end" fill="#222" >Constraint (C)</text>
+<text x="276.0" y="164.0" font-size="12" text-anchor="start"  fill="#666">2557 fallas por escenario: fuera del eje →</text>
+<text x="258.0" y="194.0" font-size="13" text-anchor="end" fill="#222" >FIFO (ThriftyDAgger)</text>
+<circle cx="805.4" cy="190.0" r="5.5" fill="#999" stroke="white"/>
+<text x="258.0" y="224.0" font-size="13" text-anchor="end" fill="#222" >Pesos iguales</text>
+<circle cx="609.5" cy="220.0" r="5.5" fill="#999" stroke="white"/>
+<path d="M270.0 235.0H1120.0" stroke="#ccc"/>
+<text x="258.0" y="254.0" font-size="13" text-anchor="end" fill="#222" >Hooke–Jeeves</text>
+<circle cx="336.4" cy="250.0" r="5.5" fill="#0072B2" stroke="white" stroke-width="1"/>
+<circle cx="325.8" cy="250.0" r="5.5" fill="#0072B2" stroke="white" stroke-width="1"/>
+<circle cx="332.7" cy="250.0" r="5.5" fill="#0072B2" stroke="white" stroke-width="1"/>
+<path d="M331.6 240.0v20" stroke="#0072B2" stroke-width="2.5"/>
+<text x="258.0" y="284.0" font-size="13" text-anchor="end" fill="#222" >Nelder–Mead</text>
+<rect x="342.6" y="274.5" width="11.0" height="11.0" fill="#E69F00" stroke="white" stroke-width="1"/>
+<rect x="319.9" y="274.5" width="11.0" height="11.0" fill="#E69F00" stroke="white" stroke-width="1"/>
+<rect x="335.7" y="274.5" width="11.0" height="11.0" fill="#E69F00" stroke="white" stroke-width="1"/>
+<path d="M338.2 270.0v20" stroke="#E69F00" stroke-width="2.5"/>
+<text x="258.0" y="314.0" font-size="13" text-anchor="end" fill="#222" >Powell + secc. dorada</text>
+<polygon points="315.5,302.9 322.7,310.0 315.5,317.1 308.4,310.0" fill="#009E73" stroke="white" stroke-width="1"/>
+<polygon points="321.8,302.9 328.9,310.0 321.8,317.1 314.6,310.0" fill="#009E73" stroke="white" stroke-width="1"/>
+<polygon points="324.7,302.9 331.8,310.0 324.7,317.1 317.5,310.0" fill="#009E73" stroke="white" stroke-width="1"/>
+<path d="M320.7 300.0v20" stroke="#009E73" stroke-width="2.5"/>
+<text x="258.0" y="344.0" font-size="13" text-anchor="end" fill="#222" >Cauchy, h = 0.25</text>
+<polygon points="319.2,332.9 325.8,344.9 312.6,344.9" fill="#CC79A7" stroke="white" stroke-width="1"/>
+<polygon points="319.6,332.9 326.2,344.9 313.0,344.9" fill="#CC79A7" stroke="white" stroke-width="1"/>
+<polygon points="334.9,332.9 341.5,344.9 328.3,344.9" fill="#CC79A7" stroke="white" stroke-width="1"/>
+<path d="M324.6 330.0v20" stroke="#CC79A7" stroke-width="2.5"/>
+<text x="258.0" y="374.0" font-size="13" text-anchor="end" fill="#222" >Cauchy, h = 10⁻⁴</text>
+<path d="M583.9 364.5L594.9 375.5M583.9 375.5L594.9 364.5" stroke="#555555" stroke-width="3"/>
+<path d="M322.1 364.5L333.1 375.5M322.1 375.5L333.1 364.5" stroke="#555555" stroke-width="3"/>
+<path d="M327.2 364.5L338.2 375.5M327.2 375.5L338.2 364.5" stroke="#555555" stroke-width="3"/>
+<path d="M416.6 360.0v20" stroke="#555555" stroke-width="2.5"/>
+<path d="M270.0 390.0H1120.0" stroke="black"/>
+<path d="M338.2 390.0v5" stroke="black"/>
+<text x="338.2" y="410.0" font-size="12" text-anchor="middle" fill="#222" >2.4</text>
+<path d="M411.5 390.0v5" stroke="black"/>
+<text x="411.5" y="410.0" font-size="12" text-anchor="middle" fill="#222" >2.6</text>
+<path d="M484.7 390.0v5" stroke="black"/>
+<text x="484.7" y="410.0" font-size="12" text-anchor="middle" fill="#222" >2.8</text>
+<path d="M557.9 390.0v5" stroke="black"/>
+<text x="557.9" y="410.0" font-size="12" text-anchor="middle" fill="#222" >3.0</text>
+<path d="M631.1 390.0v5" stroke="black"/>
+<text x="631.1" y="410.0" font-size="12" text-anchor="middle" fill="#222" >3.2</text>
+<path d="M704.3 390.0v5" stroke="black"/>
+<text x="704.3" y="410.0" font-size="12" text-anchor="middle" fill="#222" >3.4</text>
+<path d="M777.6 390.0v5" stroke="black"/>
+<text x="777.6" y="410.0" font-size="12" text-anchor="middle" fill="#222" >3.6</text>
+<path d="M850.8 390.0v5" stroke="black"/>
+<text x="850.8" y="410.0" font-size="12" text-anchor="middle" fill="#222" >3.8</text>
+<path d="M924.0 390.0v5" stroke="black"/>
+<text x="924.0" y="410.0" font-size="12" text-anchor="middle" fill="#222" >4.0</text>
+<path d="M997.2 390.0v5" stroke="black"/>
+<text x="997.2" y="410.0" font-size="12" text-anchor="middle" fill="#222" >4.2</text>
+<path d="M1070.4 390.0v5" stroke="black"/>
+<text x="1070.4" y="410.0" font-size="12" text-anchor="middle" fill="#222" >4.4</text>
+<path d="M1057.3 52.0V390.0" stroke="#444" stroke-dasharray="5,4"/>
+<text x="1051.3" y="48.0" font-size="12" text-anchor="end" fill="#222" >C.U.R.</text>
+<text x="695.0" y="434.0" font-size="14" text-anchor="middle" fill="#222" >fallas por escenario en validación (← menos = mejor; raya = media de las 3 semillas)</text>
+</svg>

@@ -17,7 +17,8 @@
 //   Entrenamiento: semillas 1-1000, 1001-2000, 2001-3000
 //   Validación:    semillas 10001-11000
 // Uso: Experimento2.exe [w1 w2 w3] [K]   (K = escenarios por juego, 1000 por defecto)
-// Salida: resultados/E2_tabla_algoritmos.csv, resultados/E2_tabla_reglas.csv
+// Salida: resultados/E2_tabla_algoritmos.csv, resultados/E2_tabla_reglas.csv,
+//         E2_convergencia.csv (cada evaluación) y E2_malla.csv (para las gráficas)
 // =============================================================
 
 #define _CRT_SECURE_NO_WARNINGS
@@ -59,6 +60,11 @@
 
 // Evaluaciones
 long evaluaciones = 0;
+
+// Registro de convergencia: cada evaluación de f(w) se guarda en un CSV
+FILE *TRAZA = NULL;
+char TRAZA_ALG[40] = "", TRAZA_SEM[20] = "";
+#define K_MALLA 50    // escenarios por punto de la malla del símplex (solo para la gráfica)
 
 // Juego de escenarios con el que se evalúa f(w)
 int SEMILLA_INI = 1;
@@ -265,7 +271,9 @@ double evaluar_juego(int semilla_ini, int K, int regla, const double *w,
 double f(const double *w)
 {
     evaluaciones++;
-    return -evaluar_juego(SEMILLA_INI, K_ESC, REGLA_PESOS, w, NULL, NULL, NULL);
+    double v = -evaluar_juego(SEMILLA_INI, K_ESC, REGLA_PESOS, w, NULL, NULL, NULL);
+    if (TRAZA) { fprintf(TRAZA, "%s,%s,%ld,%.8f\n", TRAZA_SEM, TRAZA_ALG, evaluaciones, -v); fflush(TRAZA); }
+    return v;
 }
 
 void imprimir_iter(const char *txt, int k, const double *x, double fx, double extra)
@@ -594,6 +602,10 @@ int main(int argc, char *argv[])
 
     // Paso 3
     // Para cada juego de semillas, correr los 4 algoritmos.
+    TRAZA = fopen("resultados/E2_convergencia.csv", "w");
+    if (TRAZA) fprintf(TRAZA, "semillas,algoritmo,evaluacion,rohe\n");
+    FILE *malla = fopen("resultados/E2_malla.csv", "w");
+    if (malla) fprintf(malla, "semillas,w1,w2,w3,rohe\n");
     double *fallas_k = (double *)malloc(sizeof(double) * K_ESC), *tareas_k = (double *)malloc(sizeof(double) * K_ESC);
     for (int s = 0; s < 3; s++) {
         SEMILLA_INI = inicios[s];
@@ -608,6 +620,7 @@ int main(int argc, char *argv[])
             evaluaciones = 0;
             time_t t0 = time(NULL);
             printf("\n--- %s | semillas %s ---\n", nombres[a], etiqueta);
+            strcpy(TRAZA_ALG, nombres[a]); strcpy(TRAZA_SEM, etiqueta);
             fflush(stdout);
 
             if (a == 0) fx = hooke_jeeves(x, 0.5, 2.0, 0.01);
@@ -637,8 +650,23 @@ int main(int argc, char *argv[])
             printf("Evaluaciones: %ld | tiempo: %.0f s\n", r->evals, r->segundos);
             fflush(stdout);
         }
+        // Malla del símplex (paso 0.05) con K_MALLA escenarios, solo para la gráfica
+        if (malla) {
+            int km = K_ESC < K_MALLA ? K_ESC : K_MALLA;
+            printf("Calculando la malla del simplex (231 puntos, %d escenarios)...\n", km);
+            fflush(stdout);
+            for (int i = 0; i <= 20; i++) for (int j = 0; i + j <= 20; j++) {
+                double wm[NVAR] = { i * 0.05, j * 0.05, 1.0 - (i + j) * 0.05 };
+                if (wm[2] < 0) wm[2] = 0;
+                fprintf(malla, "%s,%.2f,%.2f,%.2f,%.8f\n", etiqueta, wm[0], wm[1], wm[2],
+                        evaluar_juego(SEMILLA_INI, km, REGLA_PESOS, wm, NULL, NULL, NULL));
+            }
+            fflush(malla);
+        }
         printf("\n");
     }
+    if (TRAZA) fclose(TRAZA);
+    if (malla) fclose(malla);
 
     // Paso 5
     // Tablas del Experimento 2.

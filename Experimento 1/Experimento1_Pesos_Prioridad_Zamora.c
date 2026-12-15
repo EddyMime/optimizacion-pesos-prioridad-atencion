@@ -14,7 +14,8 @@
 //        2001-3000) y 1000 de validación (semillas 10001-11000),
 //        leídos de los archivos CSV datos/E1_escenarios_semillas_*.csv
 // Uso: Experimento1.exe [w1 w2 w3]   (sin argumentos pregunta el punto inicial)
-// Salida: resultados/E1_tabla_resultados.csv
+// Salida: resultados/E1_tabla_resultados.csv, E1_tabla_reglas.csv,
+//         E1_convergencia.csv (cada evaluación) y E1_malla.csv (para las gráficas)
 // =============================================================
 
 #define _CRT_SECURE_NO_WARNINGS
@@ -43,9 +44,17 @@
 // Reglas de prioridad
 #define REGLA_PESOS 0
 #define REGLA_CUR   1
+#define REGLA_UC    2
+#define REGLA_FIFO  3
+#define REGLA_RANDOM 4
+#define REGLA_CONSTRAINT 5
 
 // Evaluaciones
 long evaluaciones = 0;
+
+// Registro de convergencia: cada evaluación de f(w) se guarda en un CSV
+FILE *TRAZA = NULL;
+char TRAZA_ALG[40] = "", TRAZA_SEM[20] = "";
 
 // Base de datos de escenarios
 typedef struct {
@@ -135,7 +144,8 @@ void liberar(Escenarios *E)
 void simular_escenario(const Escenarios *E, int k, int regla, const double *w,
                        long *S_out, long *H_out, long *F_out)
 {
-    int sig[N] = {0}, est[N] = {0}, resto[N] = {0}, espera[N] = {0}, ok[N] = {0};
+    int sig[N] = {0}, est[N] = {0}, resto[N] = {0}, espera[N] = {0}, ok[N] = {0}, llegada[N] = {0};
+    unsigned long long azar = 88172645463325252ULL + 7919ULL * (unsigned long long)(k + 1);   // regla Random
     float ut[N] = {0}, rt[N] = {0}, ext[N] = {0};
     int dt[N] = {0}, ft[N] = {0};
     int humano[M], h_resto[M] = {0}, h_reinicio[M] = {0};
@@ -152,7 +162,7 @@ void simular_escenario(const Escenarios *E, int k, int regla, const double *w,
                 sig[i]++;
                 ut[i] = E->u[q]; rt[i] = E->r[q]; ext[i] = E->exito[q];
                 dt[i] = E->dur[q]; ft[i] = E->falla[q];
-                if (ut[i] >= THETA || rt[i] >= THETA) { est[i] = 2; espera[i] = 0; }
+                if (ut[i] >= THETA || rt[i] >= THETA) { est[i] = 2; espera[i] = 0; llegada[i] = t; }
                 else { est[i] = 1; resto[i] = dt[i]; ok[i] = ext[i] > ut[i]; }
             }
         }
@@ -163,7 +173,7 @@ void simular_escenario(const Escenarios *E, int k, int regla, const double *w,
             int elegido = -1;
             for (int i = 0; i < N; i++) if (est[i] == 3) { elegido = i; break; }
             int es_falla = elegido >= 0;
-            if (!es_falla) {
+            if (!es_falla && regla != REGLA_CONSTRAINT) {
                 double mejor = -HUGE_VAL;
                 for (int i = 0; i < N; i++) {
                     if (est[i] != 2) continue;
@@ -171,8 +181,15 @@ void simular_escenario(const Escenarios *E, int k, int regla, const double *w,
                     if (regla == REGLA_PESOS) {
                         double v = espera[i] / (double)W_MAX; if (v > 1.0) v = 1.0;
                         P = w[0] * ut[i] + w[1] * rt[i] + w[2] * v;
-                    } else {                                   // C.U.R.: U antes que R
+                    } else if (regla == REGLA_CUR) {          // C.U.R.: U antes que R
                         P = (ut[i] >= THETA) ? 2.0 + ut[i] : rt[i];
+                    } else if (regla == REGLA_UC) {           // solo incertidumbre
+                        P = ut[i];
+                    } else if (regla == REGLA_FIFO) {         // orden de llegada
+                        P = -(double)llegada[i];
+                    } else {                                   // Random
+                        azar ^= azar << 13; azar ^= azar >> 7; azar ^= azar << 17;
+                        P = (azar >> 11) * (1.0 / 9007199254740992.0);
                     }
                     if (P > mejor) { mejor = P; elegido = i; }
                 }
@@ -233,11 +250,26 @@ double rohe_promedio(const Escenarios *E, int regla, const double *w, double *fa
     return suma / E->K;
 }
 
+// ROHE, fallas y tareas promedio de una regla
+void evaluar_regla(const Escenarios *E, int regla, const double *w, double *rohe, double *fallas, double *tareas)
+{
+    double wn[NVAR], sr = 0.0, sf = 0.0, ss = 0.0;
+    long S, H, F;
+    pesos_norm(w, wn);
+    for (int k = 0; k < E->K; k++) {
+        simular_escenario(E, k, regla, wn, &S, &H, &F);
+        sr += ((double)M / N) * S / (1.0 + H); sf += F; ss += S;
+    }
+    *rohe = sr / E->K; *fallas = sf / E->K; *tareas = ss / E->K;
+}
+
 // Función objetivo: f(w) = -ROHE promedio
 double f(const double *w)
 {
     evaluaciones++;
-    return -rohe_promedio(ESC_ACTUAL, REGLA_PESOS, w, NULL);
+    double v = -rohe_promedio(ESC_ACTUAL, REGLA_PESOS, w, NULL);
+    if (TRAZA) fprintf(TRAZA, "%s,%s,%ld,%.8f\n", TRAZA_SEM, TRAZA_ALG, evaluaciones, -v);
+    return v;
 }
 
 void imprimir_iter(const char *txt, int k, const double *x, double fx, double extra)
@@ -513,6 +545,23 @@ int main(int argc, char *argv[])
     if (!leer_csv("datos/E1_escenarios_semillas_10001-11000.csv", &VAL)) return 1;
     double fallas_cur, fallas_ig;
     double rohe_cur_val = rohe_promedio(&VAL, REGLA_CUR, iguales, &fallas_cur);
+    {
+        const char *rn[6] = { "C.U.R.", "U.C.", "Random", "Constraint (C)", "FIFO", "Pesos iguales" };
+        const int ri[6] = { REGLA_CUR, REGLA_UC, REGLA_RANDOM, REGLA_CONSTRAINT, REGLA_FIFO, REGLA_PESOS };
+        FILE *fr = fopen("resultados/E1_tabla_reglas.csv", "w");
+        if (fr) fprintf(fr, "regla,rohe_val,fallas_val,tareas_val\n");
+        for (int q = 0; q < 6; q++) {
+            double ro, fa, ta;
+            evaluar_regla(&VAL, ri[q], iguales, &ro, &fa, &ta);
+            printf("Validacion %-16s ROHE = %.6f  fallas = %.3f  tareas = %.2f\n", rn[q], ro, fa, ta);
+            if (fr) fprintf(fr, "%s,%.8f,%.4f,%.3f\n", rn[q], ro, fa, ta);
+        }
+        if (fr) fclose(fr);
+    }
+    TRAZA = fopen("resultados/E1_convergencia.csv", "w");
+    if (TRAZA) fprintf(TRAZA, "semillas,algoritmo,evaluacion,rohe\n");
+    FILE *malla = fopen("resultados/E1_malla.csv", "w");
+    if (malla) fprintf(malla, "semillas,w1,w2,w3,rohe\n");
     double rohe_ig_val = rohe_promedio(&VAL, REGLA_PESOS, iguales, &fallas_ig);
     printf("Validacion: C.U.R. ROHE = %.6f (fallas %.3f); pesos iguales ROHE = %.6f (fallas %.3f)\n\n",
            rohe_cur_val, fallas_cur, rohe_ig_val, fallas_ig);
@@ -531,6 +580,7 @@ int main(int argc, char *argv[])
             evaluaciones = 0;
             clock_t t0 = clock();
             printf("\n--- %s | semillas %s ---\n", nombres[a], etiquetas[s]);
+            strcpy(TRAZA_ALG, nombres[a]); strcpy(TRAZA_SEM, etiquetas[s]);
 
             if (a == 0) fx = hooke_jeeves(x, 0.5, 2.0, 0.01);
             else if (a == 1) fx = nelder_mead(x, 0.5, 1.0, 2.0, 0.5, 0.5, 1e-6, 100);
@@ -551,6 +601,16 @@ int main(int argc, char *argv[])
             printf("El optimo es: w~ = (%.4f, %.4f, %.4f)\n", r->w[0], r->w[1], r->w[2]);
             printf("ROHE: %.6f\n", r->rohe_ent);
             printf("Evaluaciones: %ld\n", r->evals);
+        }
+        // Malla del símplex (paso 0.05) para las gráficas
+        if (malla) {
+            printf("Calculando la malla del simplex (231 puntos)...\n");
+            for (int i = 0; i <= 20; i++) for (int j = 0; i + j <= 20; j++) {
+                double wm[NVAR] = { i * 0.05, j * 0.05, 1.0 - (i + j) * 0.05 };
+                if (wm[2] < 0) wm[2] = 0;
+                fprintf(malla, "%s,%.2f,%.2f,%.2f,%.8f\n", etiquetas[s], wm[0], wm[1], wm[2],
+                        rohe_promedio(&E, REGLA_PESOS, wm, NULL));
+            }
         }
         liberar(&E);
         printf("\n");
@@ -591,6 +651,8 @@ int main(int argc, char *argv[])
                m[0], sqrt(de[0]), m[1], sqrt(de[1]), m[2], sqrt(de[2]));
     }
     if (out) { fclose(out); printf("\nTabla guardada en resultados/E1_tabla_resultados.csv\n"); }
+    if (TRAZA) fclose(TRAZA);
+    if (malla) fclose(malla);
 
     liberar(&VAL);
     if (interactivo) {

@@ -1,0 +1,1342 @@
+semillas,algoritmo,evaluacion,rohe
+1-1000,Hooke-Jeeves,1,0.02104821
+1-1000,Hooke-Jeeves,2,0.02103563
+1-1000,Hooke-Jeeves,3,0.02118058
+1-1000,Hooke-Jeeves,4,0.02155173
+1-1000,Hooke-Jeeves,5,0.02124104
+1-1000,Hooke-Jeeves,6,0.02183655
+1-1000,Hooke-Jeeves,7,0.02215046
+1-1000,Hooke-Jeeves,8,0.02214443
+1-1000,Hooke-Jeeves,9,0.02214443
+1-1000,Hooke-Jeeves,10,0.02215046
+1-1000,Hooke-Jeeves,11,0.02215046
+1-1000,Hooke-Jeeves,12,0.02184997
+1-1000,Hooke-Jeeves,13,0.02184997
+1-1000,Hooke-Jeeves,14,0.02191126
+1-1000,Hooke-Jeeves,15,0.02190462
+1-1000,Hooke-Jeeves,16,0.02199804
+1-1000,Hooke-Jeeves,17,0.02201627
+1-1000,Hooke-Jeeves,18,0.02215696
+1-1000,Hooke-Jeeves,19,0.02208928
+1-1000,Hooke-Jeeves,20,0.02210637
+1-1000,Hooke-Jeeves,21,0.02215696
+1-1000,Hooke-Jeeves,22,0.02209451
+1-1000,Hooke-Jeeves,23,0.02209451
+1-1000,Hooke-Jeeves,24,0.02211576
+1-1000,Hooke-Jeeves,25,0.02208928
+1-1000,Hooke-Jeeves,26,0.02212710
+1-1000,Hooke-Jeeves,27,0.02211009
+1-1000,Hooke-Jeeves,28,0.02201627
+1-1000,Hooke-Jeeves,29,0.02201627
+1-1000,Hooke-Jeeves,30,0.02214443
+1-1000,Hooke-Jeeves,31,0.02209984
+1-1000,Hooke-Jeeves,32,0.02214354
+1-1000,Hooke-Jeeves,33,0.02211201
+1-1000,Hooke-Jeeves,34,0.02210657
+1-1000,Hooke-Jeeves,35,0.02210657
+1-1000,Hooke-Jeeves,36,0.02212795
+1-1000,Hooke-Jeeves,37,0.02210637
+1-1000,Hooke-Jeeves,38,0.02214629
+1-1000,Hooke-Jeeves,39,0.02211505
+1-1000,Hooke-Jeeves,40,0.02212398
+1-1000,Hooke-Jeeves,41,0.02212398
+1-1000,Hooke-Jeeves,42,0.02215086
+1-1000,Hooke-Jeeves,43,0.02210957
+1-1000,Hooke-Jeeves,44,0.02216431
+1-1000,Hooke-Jeeves,45,0.02213039
+1-1000,Hooke-Jeeves,46,0.02213039
+1-1000,Hooke-Jeeves,47,0.02214629
+1-1000,Hooke-Jeeves,48,0.02214901
+1-1000,Hooke-Jeeves,49,0.02213109
+1-1000,Hooke-Jeeves,50,0.02215102
+1-1000,Hooke-Jeeves,51,0.02212555
+1-1000,Hooke-Jeeves,52,0.02212555
+1-1000,Hooke-Jeeves,53,0.02215102
+1-1000,Hooke-Jeeves,54,0.02211398
+1-1000,Hooke-Jeeves,55,0.02214629
+1-1000,Hooke-Jeeves,56,0.02215696
+1-1000,Hooke-Jeeves,57,0.02213039
+1-1000,Hooke-Jeeves,58,0.02213039
+1-1000,Hooke-Jeeves,59,0.02214683
+1-1000,Hooke-Jeeves,60,0.02213775
+1-1000,Hooke-Jeeves,61,0.02215992
+1-1000,Hooke-Jeeves,62,0.02216545
+1-1000,Hooke-Jeeves,63,0.02214238
+1-1000,Hooke-Jeeves,64,0.02214238
+1-1000,Hooke-Jeeves,65,0.02215696
+1-1000,Hooke-Jeeves,66,0.02216059
+1-1000,Hooke-Jeeves,67,0.02214719
+1-1000,Hooke-Jeeves,68,0.02216457
+1-1000,Hooke-Jeeves,69,0.02214834
+1-1000,Hooke-Jeeves,70,0.02214834
+1-1000,Hooke-Jeeves,71,0.02214719
+1-1000,Hooke-Jeeves,72,0.02212915
+1-1000,Hooke-Jeeves,73,0.02216431
+1-1000,Hooke-Jeeves,74,0.02215696
+1-1000,Hooke-Jeeves,75,0.02214238
+1-1000,Hooke-Jeeves,76,0.02214238
+1-1000,Hooke-Jeeves,77,0.02216168
+1-1000,Hooke-Jeeves,78,0.02214776
+1-1000,Hooke-Jeeves,79,0.02216510
+1-1000,Hooke-Jeeves,80,0.02216166
+1-1000,Hooke-Jeeves,81,0.02215639
+1-1000,Hooke-Jeeves,82,0.02215639
+1-1000,Nelder-Mead,1,0.02104821
+1-1000,Nelder-Mead,2,0.02103563
+1-1000,Nelder-Mead,3,0.02138496
+1-1000,Nelder-Mead,4,0.02083772
+1-1000,Nelder-Mead,5,0.02154617
+1-1000,Nelder-Mead,6,0.02184020
+1-1000,Nelder-Mead,7,0.02194913
+1-1000,Nelder-Mead,8,0.02214443
+1-1000,Nelder-Mead,9,0.02202394
+1-1000,Nelder-Mead,10,0.02164925
+1-1000,Nelder-Mead,11,0.02185012
+1-1000,Nelder-Mead,12,0.02205672
+1-1000,Nelder-Mead,13,0.02190845
+1-1000,Nelder-Mead,14,0.02206196
+1-1000,Nelder-Mead,15,0.02187088
+1-1000,Nelder-Mead,16,0.02211655
+1-1000,Nelder-Mead,17,0.02197809
+1-1000,Nelder-Mead,18,0.02208421
+1-1000,Nelder-Mead,19,0.02203055
+1-1000,Nelder-Mead,20,0.02213631
+1-1000,Nelder-Mead,21,0.02208439
+1-1000,Nelder-Mead,22,0.02213638
+1-1000,Nelder-Mead,23,0.02204122
+1-1000,Nelder-Mead,24,0.02212804
+1-1000,Nelder-Mead,25,0.02209073
+1-1000,Nelder-Mead,26,0.02212732
+1-1000,Nelder-Mead,27,0.02212787
+1-1000,Nelder-Mead,28,0.02212025
+1-1000,Nelder-Mead,29,0.02211667
+1-1000,Nelder-Mead,30,0.02211917
+1-1000,Nelder-Mead,31,0.02211497
+1-1000,Nelder-Mead,32,0.02213528
+1-1000,Nelder-Mead,33,0.02211324
+1-1000,Nelder-Mead,34,0.02212006
+1-1000,Nelder-Mead,35,0.02212660
+1-1000,Nelder-Mead,36,0.02211565
+1-1000,Nelder-Mead,37,0.02213752
+1-1000,Nelder-Mead,38,0.02211113
+1-1000,Nelder-Mead,39,0.02213199
+1-1000,Nelder-Mead,40,0.02213641
+1-1000,Nelder-Mead,41,0.02212768
+1-1000,Nelder-Mead,42,0.02214293
+1-1000,Nelder-Mead,43,0.02213218
+1-1000,Nelder-Mead,44,0.02214245
+1-1000,Nelder-Mead,45,0.02213540
+1-1000,Nelder-Mead,46,0.02213992
+1-1000,Nelder-Mead,47,0.02213914
+1-1000,Nelder-Mead,48,0.02214096
+1-1000,Nelder-Mead,49,0.02213760
+1-1000,Nelder-Mead,50,0.02214263
+1-1000,Nelder-Mead,51,0.02213729
+1-1000,Nelder-Mead,52,0.02214342
+1-1000,Nelder-Mead,53,0.02214237
+1-1000,Nelder-Mead,54,0.02214138
+1-1000,Nelder-Mead,55,0.02214059
+1-1000,Nelder-Mead,56,0.02214439
+1-1000,Nelder-Mead,57,0.02214192
+1-1000,Nelder-Mead,58,0.02214218
+1-1000,Nelder-Mead,59,0.02214070
+1-1000,Nelder-Mead,60,0.02214356
+1-1000,Nelder-Mead,61,0.02214068
+1-1000,Nelder-Mead,62,0.02214528
+1-1000,Powell + seccion dorada,1,0.02104821
+1-1000,Powell + seccion dorada,2,0.02109492
+1-1000,Powell + seccion dorada,3,0.02100719
+1-1000,Powell + seccion dorada,4,0.02118805
+1-1000,Powell + seccion dorada,5,0.02126668
+1-1000,Powell + seccion dorada,6,0.02132014
+1-1000,Powell + seccion dorada,7,0.02135639
+1-1000,Powell + seccion dorada,8,0.02136343
+1-1000,Powell + seccion dorada,9,0.02137344
+1-1000,Powell + seccion dorada,10,0.02139205
+1-1000,Powell + seccion dorada,11,0.02138342
+1-1000,Powell + seccion dorada,12,0.02138225
+1-1000,Powell + seccion dorada,13,0.02138658
+1-1000,Powell + seccion dorada,14,0.02138591
+1-1000,Powell + seccion dorada,15,0.02138922
+1-1000,Powell + seccion dorada,16,0.02138865
+1-1000,Powell + seccion dorada,17,0.02116934
+1-1000,Powell + seccion dorada,18,0.02152359
+1-1000,Powell + seccion dorada,19,0.02163763
+1-1000,Powell + seccion dorada,20,0.02168929
+1-1000,Powell + seccion dorada,21,0.02170067
+1-1000,Powell + seccion dorada,22,0.02170364
+1-1000,Powell + seccion dorada,23,0.02171055
+1-1000,Powell + seccion dorada,24,0.02170999
+1-1000,Powell + seccion dorada,25,0.02170970
+1-1000,Powell + seccion dorada,26,0.02171319
+1-1000,Powell + seccion dorada,27,0.02170949
+1-1000,Powell + seccion dorada,28,0.02170965
+1-1000,Powell + seccion dorada,29,0.02171257
+1-1000,Powell + seccion dorada,30,0.02171260
+1-1000,Powell + seccion dorada,31,0.02171305
+1-1000,Powell + seccion dorada,32,0.02180974
+1-1000,Powell + seccion dorada,33,0.02163883
+1-1000,Powell + seccion dorada,34,0.02187577
+1-1000,Powell + seccion dorada,35,0.02197305
+1-1000,Powell + seccion dorada,36,0.02207214
+1-1000,Powell + seccion dorada,37,0.02208835
+1-1000,Powell + seccion dorada,38,0.02208781
+1-1000,Powell + seccion dorada,39,0.02207542
+1-1000,Powell + seccion dorada,40,0.02209359
+1-1000,Powell + seccion dorada,41,0.02209908
+1-1000,Powell + seccion dorada,42,0.02210241
+1-1000,Powell + seccion dorada,43,0.02209480
+1-1000,Powell + seccion dorada,44,0.02210271
+1-1000,Powell + seccion dorada,45,0.02210016
+1-1000,Powell + seccion dorada,46,0.02210016
+1-1000,Powell + seccion dorada,47,0.02199462
+1-1000,Powell + seccion dorada,48,0.02208374
+1-1000,Powell + seccion dorada,49,0.02202771
+1-1000,Powell + seccion dorada,50,0.02210409
+1-1000,Powell + seccion dorada,51,0.02207191
+1-1000,Powell + seccion dorada,52,0.02212972
+1-1000,Powell + seccion dorada,53,0.02211646
+1-1000,Powell + seccion dorada,54,0.02212016
+1-1000,Powell + seccion dorada,55,0.02213787
+1-1000,Powell + seccion dorada,56,0.02213483
+1-1000,Powell + seccion dorada,57,0.02214495
+1-1000,Powell + seccion dorada,58,0.02213636
+1-1000,Powell + seccion dorada,59,0.02214211
+1-1000,Powell + seccion dorada,60,0.02214361
+1-1000,Powell + seccion dorada,61,0.02214375
+1-1000,Powell + seccion dorada,62,0.02213884
+1-1000,Powell + seccion dorada,63,0.02213568
+1-1000,Powell + seccion dorada,64,0.02211999
+1-1000,Powell + seccion dorada,65,0.02214089
+1-1000,Powell + seccion dorada,66,0.02214259
+1-1000,Powell + seccion dorada,67,0.02214099
+1-1000,Powell + seccion dorada,68,0.02214463
+1-1000,Powell + seccion dorada,69,0.02214495
+1-1000,Powell + seccion dorada,70,0.02214087
+1-1000,Powell + seccion dorada,71,0.02214375
+1-1000,Powell + seccion dorada,72,0.02214147
+1-1000,Powell + seccion dorada,73,0.02214375
+1-1000,Powell + seccion dorada,74,0.02214495
+1-1000,Powell + seccion dorada,75,0.02214495
+1-1000,Powell + seccion dorada,76,0.02214495
+1-1000,Powell + seccion dorada,77,0.02202915
+1-1000,Powell + seccion dorada,78,0.02202358
+1-1000,Powell + seccion dorada,79,0.02189286
+1-1000,Powell + seccion dorada,80,0.02210315
+1-1000,Powell + seccion dorada,81,0.02209688
+1-1000,Powell + seccion dorada,82,0.02209138
+1-1000,Powell + seccion dorada,83,0.02214495
+1-1000,Powell + seccion dorada,84,0.02212609
+1-1000,Powell + seccion dorada,85,0.02212808
+1-1000,Powell + seccion dorada,86,0.02214765
+1-1000,Powell + seccion dorada,87,0.02213400
+1-1000,Powell + seccion dorada,88,0.02214516
+1-1000,Powell + seccion dorada,89,0.02214495
+1-1000,Powell + seccion dorada,90,0.02214492
+1-1000,Powell + seccion dorada,91,0.02214765
+1-1000,Powell + seccion dorada,92,0.02205626
+1-1000,Powell + seccion dorada,93,0.02204028
+1-1000,Powell + seccion dorada,94,0.02194067
+1-1000,Powell + seccion dorada,95,0.02210936
+1-1000,Powell + seccion dorada,96,0.02210240
+1-1000,Powell + seccion dorada,97,0.02209991
+1-1000,Powell + seccion dorada,98,0.02213307
+1-1000,Powell + seccion dorada,99,0.02213726
+1-1000,Powell + seccion dorada,100,0.02211370
+1-1000,Powell + seccion dorada,101,0.02214489
+1-1000,Powell + seccion dorada,102,0.02214344
+1-1000,Powell + seccion dorada,103,0.02213792
+1-1000,Powell + seccion dorada,104,0.02214781
+1-1000,Powell + seccion dorada,105,0.02214597
+1-1000,Powell + seccion dorada,106,0.02214765
+1-1000,Powell + seccion dorada,107,0.02209903
+1-1000,Powell + seccion dorada,108,0.02209152
+1-1000,Powell + seccion dorada,109,0.02209205
+1-1000,Powell + seccion dorada,110,0.02212553
+1-1000,Powell + seccion dorada,111,0.02213007
+1-1000,Powell + seccion dorada,112,0.02211134
+1-1000,Powell + seccion dorada,113,0.02214567
+1-1000,Powell + seccion dorada,114,0.02214375
+1-1000,Powell + seccion dorada,115,0.02214512
+1-1000,Powell + seccion dorada,116,0.02214423
+1-1000,Powell + seccion dorada,117,0.02214781
+1-1000,Powell + seccion dorada,118,0.02214696
+1-1000,Powell + seccion dorada,119,0.02214543
+1-1000,Powell + seccion dorada,120,0.02214885
+1-1000,Powell + seccion dorada,121,0.02214781
+1-1000,Powell + seccion dorada,122,0.02202418
+1-1000,Powell + seccion dorada,123,0.02202538
+1-1000,Powell + seccion dorada,124,0.02188654
+1-1000,Powell + seccion dorada,125,0.02210288
+1-1000,Powell + seccion dorada,126,0.02209289
+1-1000,Powell + seccion dorada,127,0.02209221
+1-1000,Powell + seccion dorada,128,0.02213403
+1-1000,Powell + seccion dorada,129,0.02212901
+1-1000,Powell + seccion dorada,130,0.02212761
+1-1000,Powell + seccion dorada,131,0.02214627
+1-1000,Powell + seccion dorada,132,0.02214494
+1-1000,Powell + seccion dorada,133,0.02214630
+1-1000,Powell + seccion dorada,134,0.02214408
+1-1000,Powell + seccion dorada,135,0.02214781
+1-1000,Powell + seccion dorada,136,0.02214885
+1-1000,Powell + seccion dorada,137,0.02205634
+1-1000,Powell + seccion dorada,138,0.02204119
+1-1000,Powell + seccion dorada,139,0.02193654
+1-1000,Powell + seccion dorada,140,0.02210596
+1-1000,Powell + seccion dorada,141,0.02210377
+1-1000,Powell + seccion dorada,142,0.02210190
+1-1000,Powell + seccion dorada,143,0.02213270
+1-1000,Powell + seccion dorada,144,0.02213580
+1-1000,Powell + seccion dorada,145,0.02211756
+1-1000,Powell + seccion dorada,146,0.02214399
+1-1000,Powell + seccion dorada,147,0.02214168
+1-1000,Powell + seccion dorada,148,0.02213731
+1-1000,Powell + seccion dorada,149,0.02214687
+1-1000,Powell + seccion dorada,150,0.02214765
+1-1000,Powell + seccion dorada,151,0.02214885
+1-1000,Powell + seccion dorada,152,0.02209532
+1-1000,Powell + seccion dorada,153,0.02209347
+1-1000,Powell + seccion dorada,154,0.02209217
+1-1000,Powell + seccion dorada,155,0.02212577
+1-1000,Powell + seccion dorada,156,0.02212774
+1-1000,Powell + seccion dorada,157,0.02211389
+1-1000,Powell + seccion dorada,158,0.02214348
+1-1000,Powell + seccion dorada,159,0.02214087
+1-1000,Powell + seccion dorada,160,0.02214211
+1-1000,Powell + seccion dorada,161,0.02214781
+1-1000,Powell + seccion dorada,162,0.02214613
+1-1000,Powell + seccion dorada,163,0.02214555
+1-1000,Powell + seccion dorada,164,0.02214885
+1-1000,Powell + seccion dorada,165,0.02214885
+1-1000,Powell + seccion dorada,166,0.02214885
+1-1000,Powell + seccion dorada,167,0.02202555
+1-1000,Powell + seccion dorada,168,0.02202242
+1-1000,Powell + seccion dorada,169,0.02188386
+1-1000,Powell + seccion dorada,170,0.02210504
+1-1000,Powell + seccion dorada,171,0.02209459
+1-1000,Powell + seccion dorada,172,0.02209378
+1-1000,Powell + seccion dorada,173,0.02213413
+1-1000,Powell + seccion dorada,174,0.02212895
+1-1000,Powell + seccion dorada,175,0.02212752
+1-1000,Powell + seccion dorada,176,0.02214627
+1-1000,Powell + seccion dorada,177,0.02214408
+1-1000,Powell + seccion dorada,178,0.02214885
+1-1000,Powell + seccion dorada,179,0.02214494
+1-1000,Powell + seccion dorada,180,0.02214781
+1-1000,Powell + seccion dorada,181,0.02214781
+1-1000,Powell + seccion dorada,182,0.02205634
+1-1000,Powell + seccion dorada,183,0.02204119
+1-1000,Powell + seccion dorada,184,0.02193654
+1-1000,Powell + seccion dorada,185,0.02210596
+1-1000,Powell + seccion dorada,186,0.02210377
+1-1000,Powell + seccion dorada,187,0.02210190
+1-1000,Powell + seccion dorada,188,0.02213270
+1-1000,Powell + seccion dorada,189,0.02213580
+1-1000,Powell + seccion dorada,190,0.02211756
+1-1000,Powell + seccion dorada,191,0.02214399
+1-1000,Powell + seccion dorada,192,0.02214168
+1-1000,Powell + seccion dorada,193,0.02213731
+1-1000,Powell + seccion dorada,194,0.02214687
+1-1000,Powell + seccion dorada,195,0.02214765
+1-1000,Powell + seccion dorada,196,0.02214885
+1-1000,Powell + seccion dorada,197,0.02209532
+1-1000,Powell + seccion dorada,198,0.02209347
+1-1000,Powell + seccion dorada,199,0.02209217
+1-1000,Powell + seccion dorada,200,0.02212577
+1-1000,Powell + seccion dorada,201,0.02212774
+1-1000,Powell + seccion dorada,202,0.02211389
+1-1000,Powell + seccion dorada,203,0.02214348
+1-1000,Powell + seccion dorada,204,0.02214087
+1-1000,Powell + seccion dorada,205,0.02214211
+1-1000,Powell + seccion dorada,206,0.02214781
+1-1000,Powell + seccion dorada,207,0.02214613
+1-1000,Powell + seccion dorada,208,0.02214555
+1-1000,Powell + seccion dorada,209,0.02214885
+1-1000,Powell + seccion dorada,210,0.02214885
+1-1000,Powell + seccion dorada,211,0.02214885
+1-1000,Powell + seccion dorada,212,0.02202555
+1-1000,Powell + seccion dorada,213,0.02202242
+1-1000,Powell + seccion dorada,214,0.02188386
+1-1000,Powell + seccion dorada,215,0.02210504
+1-1000,Powell + seccion dorada,216,0.02209459
+1-1000,Powell + seccion dorada,217,0.02209378
+1-1000,Powell + seccion dorada,218,0.02213413
+1-1000,Powell + seccion dorada,219,0.02212895
+1-1000,Powell + seccion dorada,220,0.02212752
+1-1000,Powell + seccion dorada,221,0.02214627
+1-1000,Powell + seccion dorada,222,0.02214408
+1-1000,Powell + seccion dorada,223,0.02214885
+1-1000,Powell + seccion dorada,224,0.02214494
+1-1000,Powell + seccion dorada,225,0.02214781
+1-1000,Powell + seccion dorada,226,0.02214781
+1-1000,Cauchy h=1e-4,1,0.02104821
+1-1000,Cauchy h=1e-4,2,0.02104821
+1-1000,Cauchy h=1e-4,3,0.02104821
+1-1000,Cauchy h=1e-4,4,0.02104821
+1-1000,Cauchy h=1e-4,5,0.02105052
+1-1000,Cauchy h=1e-4,6,0.02105052
+1-1000,Cauchy h=1e-4,7,0.02104821
+1-1000,Cauchy h=1e-4,8,0.02076281
+1-1000,Cauchy h=1e-4,9,0.02067127
+1-1000,Cauchy h=1e-4,10,0.02085059
+1-1000,Cauchy h=1e-4,11,0.02088873
+1-1000,Cauchy h=1e-4,12,0.02098011
+1-1000,Cauchy h=1e-4,13,0.02102633
+1-1000,Cauchy h=1e-4,14,0.02103951
+1-1000,Cauchy h=1e-4,15,0.02103510
+1-1000,Cauchy h=1e-4,16,0.02103546
+1-1000,Cauchy h=1e-4,17,0.02103472
+1-1000,Cauchy h=1e-4,18,0.02103934
+1-1000,Cauchy h=1e-4,19,0.02103786
+1-1000,Cauchy h=1e-4,20,0.02103951
+1-1000,Cauchy h=0.25,1,0.02104821
+1-1000,Cauchy h=0.25,2,0.02102692
+1-1000,Cauchy h=0.25,3,0.02111138
+1-1000,Cauchy h=0.25,4,0.02119250
+1-1000,Cauchy h=0.25,5,0.02086021
+1-1000,Cauchy h=0.25,6,0.02093654
+1-1000,Cauchy h=0.25,7,0.02122641
+1-1000,Cauchy h=0.25,8,0.02144435
+1-1000,Cauchy h=0.25,9,0.02172069
+1-1000,Cauchy h=0.25,10,0.02182609
+1-1000,Cauchy h=0.25,11,0.02187130
+1-1000,Cauchy h=0.25,12,0.02192202
+1-1000,Cauchy h=0.25,13,0.02194052
+1-1000,Cauchy h=0.25,14,0.02194987
+1-1000,Cauchy h=0.25,15,0.02195929
+1-1000,Cauchy h=0.25,16,0.02195071
+1-1000,Cauchy h=0.25,17,0.02195937
+1-1000,Cauchy h=0.25,18,0.02195745
+1-1000,Cauchy h=0.25,19,0.02195679
+1-1000,Cauchy h=0.25,20,0.02195773
+1-1000,Cauchy h=0.25,21,0.02185500
+1-1000,Cauchy h=0.25,22,0.02193147
+1-1000,Cauchy h=0.25,23,0.02201584
+1-1000,Cauchy h=0.25,24,0.02186766
+1-1000,Cauchy h=0.25,25,0.02182990
+1-1000,Cauchy h=0.25,26,0.02205173
+1-1000,Cauchy h=0.25,27,0.02209169
+1-1000,Cauchy h=0.25,28,0.02211688
+1-1000,Cauchy h=0.25,29,0.02205978
+1-1000,Cauchy h=0.25,30,0.02212194
+1-1000,Cauchy h=0.25,31,0.02211722
+1-1000,Cauchy h=0.25,32,0.02213604
+1-1000,Cauchy h=0.25,33,0.02213986
+1-1000,Cauchy h=0.25,34,0.02212170
+1-1000,Cauchy h=0.25,35,0.02214002
+1-1000,Cauchy h=0.25,36,0.02213543
+1-1000,Cauchy h=0.25,37,0.02213952
+1-1000,Cauchy h=0.25,38,0.02213859
+1-1000,Cauchy h=0.25,39,0.02213968
+1-1000,Cauchy h=0.25,40,0.02209223
+1-1000,Cauchy h=0.25,41,0.02205411
+1-1000,Cauchy h=0.25,42,0.02212403
+1-1000,Cauchy h=0.25,43,0.02208054
+1-1000,Cauchy h=0.25,44,0.02210255
+1-1000,Cauchy h=0.25,45,0.02200863
+1-1000,Cauchy h=0.25,46,0.02205058
+1-1000,Cauchy h=0.25,47,0.02199249
+1-1000,Cauchy h=0.25,48,0.02209630
+1-1000,Cauchy h=0.25,49,0.02212099
+1-1000,Cauchy h=0.25,50,0.02215397
+1-1000,Cauchy h=0.25,51,0.02213034
+1-1000,Cauchy h=0.25,52,0.02215115
+1-1000,Cauchy h=0.25,53,0.02214033
+1-1000,Cauchy h=0.25,54,0.02215174
+1-1000,Cauchy h=0.25,55,0.02214668
+1-1000,Cauchy h=0.25,56,0.02215392
+1-1000,Cauchy h=0.25,57,0.02215125
+1-1000,Cauchy h=0.25,58,0.02215443
+1-1000,Cauchy h=0.25,59,0.02210613
+1-1000,Cauchy h=0.25,60,0.02210159
+1-1000,Cauchy h=0.25,61,0.02214186
+1-1000,Cauchy h=0.25,62,0.02209332
+1-1000,Cauchy h=0.25,63,0.02207262
+1-1000,Cauchy h=0.25,64,0.02205566
+1-1000,Cauchy h=0.25,65,0.02211219
+1-1000,Cauchy h=0.25,66,0.02208893
+1-1000,Cauchy h=0.25,67,0.02213094
+1-1000,Cauchy h=0.25,68,0.02213434
+1-1000,Cauchy h=0.25,69,0.02214829
+1-1000,Cauchy h=0.25,70,0.02216278
+1-1000,Cauchy h=0.25,71,0.02216324
+1-1000,Cauchy h=0.25,72,0.02216490
+1-1000,Cauchy h=0.25,73,0.02216171
+1-1000,Cauchy h=0.25,74,0.02216377
+1-1000,Cauchy h=0.25,75,0.02216275
+1-1000,Cauchy h=0.25,76,0.02216425
+1-1000,Cauchy h=0.25,77,0.02216490
+1-1000,Cauchy h=0.25,78,0.02209930
+1-1000,Cauchy h=0.25,79,0.02209542
+1-1000,Cauchy h=0.25,80,0.02214121
+1-1000,Cauchy h=0.25,81,0.02210098
+1-1000,Cauchy h=0.25,82,0.02206609
+1-1000,Cauchy h=0.25,83,0.02206290
+1-1000,Cauchy h=0.25,84,0.02214145
+1-1000,Cauchy h=0.25,85,0.02211456
+1-1000,Cauchy h=0.25,86,0.02213110
+1-1000,Cauchy h=0.25,87,0.02214113
+1-1000,Cauchy h=0.25,88,0.02213893
+1-1000,Cauchy h=0.25,89,0.02213240
+1-1000,Cauchy h=0.25,90,0.02213560
+1-1000,Cauchy h=0.25,91,0.02213469
+1-1000,Cauchy h=0.25,92,0.02213839
+1-1000,Cauchy h=0.25,93,0.02213760
+1-1000,Cauchy h=0.25,94,0.02213989
+1-1000,Cauchy h=0.25,95,0.02214161
+1-1000,Cauchy h=0.25,96,0.02214145
+1001-2000,Hooke-Jeeves,1,0.02142456
+1001-2000,Hooke-Jeeves,2,0.02144518
+1001-2000,Hooke-Jeeves,3,0.02166084
+1001-2000,Hooke-Jeeves,4,0.02142456
+1001-2000,Hooke-Jeeves,5,0.02193311
+1001-2000,Hooke-Jeeves,6,0.02217678
+1001-2000,Hooke-Jeeves,7,0.02204249
+1001-2000,Hooke-Jeeves,8,0.02230792
+1001-2000,Hooke-Jeeves,9,0.02241092
+1001-2000,Hooke-Jeeves,10,0.02226998
+1001-2000,Hooke-Jeeves,11,0.02226998
+1001-2000,Hooke-Jeeves,12,0.02233516
+1001-2000,Hooke-Jeeves,13,0.02231566
+1001-2000,Hooke-Jeeves,14,0.02231737
+1001-2000,Hooke-Jeeves,15,0.02233464
+1001-2000,Hooke-Jeeves,16,0.02231621
+1001-2000,Hooke-Jeeves,17,0.02243258
+1001-2000,Hooke-Jeeves,18,0.02239853
+1001-2000,Hooke-Jeeves,19,0.02243724
+1001-2000,Hooke-Jeeves,20,0.02241506
+1001-2000,Hooke-Jeeves,21,0.02244404
+1001-2000,Hooke-Jeeves,22,0.02234700
+1001-2000,Hooke-Jeeves,23,0.02234700
+1001-2000,Hooke-Jeeves,24,0.02242645
+1001-2000,Hooke-Jeeves,25,0.02235082
+1001-2000,Hooke-Jeeves,26,0.02243724
+1001-2000,Hooke-Jeeves,27,0.02241506
+1001-2000,Hooke-Jeeves,28,0.02244404
+1001-2000,Hooke-Jeeves,29,0.02234700
+1001-2000,Hooke-Jeeves,30,0.02234700
+1001-2000,Hooke-Jeeves,31,0.02236894
+1001-2000,Hooke-Jeeves,32,0.02240750
+1001-2000,Hooke-Jeeves,33,0.02243724
+1001-2000,Hooke-Jeeves,34,0.02239823
+1001-2000,Hooke-Jeeves,35,0.02234700
+1001-2000,Hooke-Jeeves,36,0.02234700
+1001-2000,Hooke-Jeeves,37,0.02241242
+1001-2000,Hooke-Jeeves,38,0.02244218
+1001-2000,Hooke-Jeeves,39,0.02244727
+1001-2000,Hooke-Jeeves,40,0.02238845
+1001-2000,Hooke-Jeeves,41,0.02238845
+1001-2000,Hooke-Jeeves,42,0.02243724
+1001-2000,Hooke-Jeeves,43,0.02244404
+1001-2000,Hooke-Jeeves,44,0.02245028
+1001-2000,Hooke-Jeeves,45,0.02237346
+1001-2000,Hooke-Jeeves,46,0.02237346
+1001-2000,Hooke-Jeeves,47,0.02244814
+1001-2000,Hooke-Jeeves,48,0.02244424
+1001-2000,Hooke-Jeeves,49,0.02243258
+1001-2000,Hooke-Jeeves,50,0.02242742
+1001-2000,Hooke-Jeeves,51,0.02244404
+1001-2000,Hooke-Jeeves,52,0.02238290
+1001-2000,Hooke-Jeeves,53,0.02238290
+1001-2000,Hooke-Jeeves,54,0.02244291
+1001-2000,Hooke-Jeeves,55,0.02243321
+1001-2000,Hooke-Jeeves,56,0.02243681
+1001-2000,Hooke-Jeeves,57,0.02244404
+1001-2000,Hooke-Jeeves,58,0.02237346
+1001-2000,Hooke-Jeeves,59,0.02237346
+1001-2000,Hooke-Jeeves,60,0.02244404
+1001-2000,Hooke-Jeeves,61,0.02243682
+1001-2000,Hooke-Jeeves,62,0.02243719
+1001-2000,Hooke-Jeeves,63,0.02243933
+1001-2000,Hooke-Jeeves,64,0.02241171
+1001-2000,Hooke-Jeeves,65,0.02241171
+1001-2000,Hooke-Jeeves,66,0.02243667
+1001-2000,Hooke-Jeeves,67,0.02243369
+1001-2000,Hooke-Jeeves,68,0.02244011
+1001-2000,Hooke-Jeeves,69,0.02243937
+1001-2000,Hooke-Jeeves,70,0.02243158
+1001-2000,Hooke-Jeeves,71,0.02243158
+1001-2000,Hooke-Jeeves,72,0.02243956
+1001-2000,Hooke-Jeeves,73,0.02243868
+1001-2000,Hooke-Jeeves,74,0.02244727
+1001-2000,Hooke-Jeeves,75,0.02244673
+1001-2000,Hooke-Jeeves,76,0.02244832
+1001-2000,Hooke-Jeeves,77,0.02244832
+1001-2000,Hooke-Jeeves,78,0.02244673
+1001-2000,Hooke-Jeeves,79,0.02244781
+1001-2000,Hooke-Jeeves,80,0.02244583
+1001-2000,Hooke-Jeeves,81,0.02244735
+1001-2000,Hooke-Jeeves,82,0.02244987
+1001-2000,Hooke-Jeeves,83,0.02244987
+1001-2000,Nelder-Mead,1,0.02142456
+1001-2000,Nelder-Mead,2,0.02144518
+1001-2000,Nelder-Mead,3,0.02175763
+1001-2000,Nelder-Mead,4,0.02120252
+1001-2000,Nelder-Mead,5,0.02189549
+1001-2000,Nelder-Mead,6,0.02217678
+1001-2000,Nelder-Mead,7,0.02199178
+1001-2000,Nelder-Mead,8,0.02236578
+1001-2000,Nelder-Mead,9,0.02224432
+1001-2000,Nelder-Mead,10,0.02184614
+1001-2000,Nelder-Mead,11,0.02202208
+1001-2000,Nelder-Mead,12,0.02239284
+1001-2000,Nelder-Mead,13,0.02232659
+1001-2000,Nelder-Mead,14,0.02209475
+1001-2000,Nelder-Mead,15,0.02219085
+1001-2000,Nelder-Mead,16,0.02238814
+1001-2000,Nelder-Mead,17,0.02232301
+1001-2000,Nelder-Mead,18,0.02235718
+1001-2000,Nelder-Mead,19,0.02235772
+1001-2000,Nelder-Mead,20,0.02241057
+1001-2000,Nelder-Mead,21,0.02233753
+1001-2000,Nelder-Mead,22,0.02239802
+1001-2000,Nelder-Mead,23,0.02225371
+1001-2000,Nelder-Mead,24,0.02243457
+1001-2000,Nelder-Mead,25,0.02241740
+1001-2000,Nelder-Mead,26,0.02237544
+1001-2000,Nelder-Mead,27,0.02243441
+1001-2000,Nelder-Mead,28,0.02244118
+1001-2000,Nelder-Mead,29,0.02241345
+1001-2000,Nelder-Mead,30,0.02240824
+1001-2000,Nelder-Mead,31,0.02242592
+1001-2000,Nelder-Mead,32,0.02241953
+1001-2000,Nelder-Mead,33,0.02243745
+1001-2000,Nelder-Mead,34,0.02240951
+1001-2000,Nelder-Mead,35,0.02243805
+1001-2000,Nelder-Mead,36,0.02244608
+1001-2000,Nelder-Mead,37,0.02243670
+1001-2000,Nelder-Mead,38,0.02243156
+1001-2000,Nelder-Mead,39,0.02244880
+1001-2000,Nelder-Mead,40,0.02244237
+1001-2000,Nelder-Mead,41,0.02243857
+1001-2000,Nelder-Mead,42,0.02243908
+1001-2000,Nelder-Mead,43,0.02244549
+1001-2000,Nelder-Mead,44,0.02243254
+1001-2000,Nelder-Mead,45,0.02243528
+1001-2000,Nelder-Mead,46,0.02243757
+1001-2000,Nelder-Mead,47,0.02244487
+1001-2000,Nelder-Mead,48,0.02243614
+1001-2000,Nelder-Mead,49,0.02243656
+1001-2000,Nelder-Mead,50,0.02244844
+1001-2000,Nelder-Mead,51,0.02243949
+1001-2000,Nelder-Mead,52,0.02244334
+1001-2000,Nelder-Mead,53,0.02243726
+1001-2000,Nelder-Mead,54,0.02243620
+1001-2000,Nelder-Mead,55,0.02244824
+1001-2000,Nelder-Mead,56,0.02244863
+1001-2000,Nelder-Mead,57,0.02243890
+1001-2000,Nelder-Mead,58,0.02244291
+1001-2000,Nelder-Mead,59,0.02244582
+1001-2000,Nelder-Mead,60,0.02244920
+1001-2000,Nelder-Mead,61,0.02244291
+1001-2000,Powell + seccion dorada,1,0.02142456
+1001-2000,Powell + seccion dorada,2,0.02145106
+1001-2000,Powell + seccion dorada,3,0.02139690
+1001-2000,Powell + seccion dorada,4,0.02159349
+1001-2000,Powell + seccion dorada,5,0.02163585
+1001-2000,Powell + seccion dorada,6,0.02170097
+1001-2000,Powell + seccion dorada,7,0.02173275
+1001-2000,Powell + seccion dorada,8,0.02174449
+1001-2000,Powell + seccion dorada,9,0.02175955
+1001-2000,Powell + seccion dorada,10,0.02178432
+1001-2000,Powell + seccion dorada,11,0.02178839
+1001-2000,Powell + seccion dorada,12,0.02179513
+1001-2000,Powell + seccion dorada,13,0.02179464
+1001-2000,Powell + seccion dorada,14,0.02179134
+1001-2000,Powell + seccion dorada,15,0.02179776
+1001-2000,Powell + seccion dorada,16,0.02179759
+1001-2000,Powell + seccion dorada,17,0.02155970
+1001-2000,Powell + seccion dorada,18,0.02195099
+1001-2000,Powell + seccion dorada,19,0.02202963
+1001-2000,Powell + seccion dorada,20,0.02205687
+1001-2000,Powell + seccion dorada,21,0.02207918
+1001-2000,Powell + seccion dorada,22,0.02209840
+1001-2000,Powell + seccion dorada,23,0.02212099
+1001-2000,Powell + seccion dorada,24,0.02211652
+1001-2000,Powell + seccion dorada,25,0.02211424
+1001-2000,Powell + seccion dorada,26,0.02211795
+1001-2000,Powell + seccion dorada,27,0.02211795
+1001-2000,Powell + seccion dorada,28,0.02211799
+1001-2000,Powell + seccion dorada,29,0.02211654
+1001-2000,Powell + seccion dorada,30,0.02212018
+1001-2000,Powell + seccion dorada,31,0.02212268
+1001-2000,Powell + seccion dorada,32,0.02216649
+1001-2000,Powell + seccion dorada,33,0.02203244
+1001-2000,Powell + seccion dorada,34,0.02224037
+1001-2000,Powell + seccion dorada,35,0.02231324
+1001-2000,Powell + seccion dorada,36,0.02234840
+1001-2000,Powell + seccion dorada,37,0.02240383
+1001-2000,Powell + seccion dorada,38,0.02241937
+1001-2000,Powell + seccion dorada,39,0.02241638
+1001-2000,Powell + seccion dorada,40,0.02241251
+1001-2000,Powell + seccion dorada,41,0.02241655
+1001-2000,Powell + seccion dorada,42,0.02241798
+1001-2000,Powell + seccion dorada,43,0.02242318
+1001-2000,Powell + seccion dorada,44,0.02242496
+1001-2000,Powell + seccion dorada,45,0.02241930
+1001-2000,Powell + seccion dorada,46,0.02242345
+1001-2000,Powell + seccion dorada,47,0.02233640
+1001-2000,Powell + seccion dorada,48,0.02244121
+1001-2000,Powell + seccion dorada,49,0.02235278
+1001-2000,Powell + seccion dorada,50,0.02244116
+1001-2000,Powell + seccion dorada,51,0.02237099
+1001-2000,Powell + seccion dorada,52,0.02244601
+1001-2000,Powell + seccion dorada,53,0.02246717
+1001-2000,Powell + seccion dorada,54,0.02245335
+1001-2000,Powell + seccion dorada,55,0.02245280
+1001-2000,Powell + seccion dorada,56,0.02245049
+1001-2000,Powell + seccion dorada,57,0.02246162
+1001-2000,Powell + seccion dorada,58,0.02245340
+1001-2000,Powell + seccion dorada,59,0.02246633
+1001-2000,Powell + seccion dorada,60,0.02246576
+1001-2000,Powell + seccion dorada,61,0.02246639
+1001-2000,Powell + seccion dorada,62,0.02245718
+1001-2000,Powell + seccion dorada,63,0.02244625
+1001-2000,Powell + seccion dorada,64,0.02245882
+1001-2000,Powell + seccion dorada,65,0.02245720
+1001-2000,Powell + seccion dorada,66,0.02245697
+1001-2000,Powell + seccion dorada,67,0.02245963
+1001-2000,Powell + seccion dorada,68,0.02245754
+1001-2000,Powell + seccion dorada,69,0.02245225
+1001-2000,Powell + seccion dorada,70,0.02245983
+1001-2000,Powell + seccion dorada,71,0.02246217
+1001-2000,Powell + seccion dorada,72,0.02246217
+1001-2000,Powell + seccion dorada,73,0.02246255
+1001-2000,Powell + seccion dorada,74,0.02246001
+1001-2000,Powell + seccion dorada,75,0.02246217
+1001-2000,Powell + seccion dorada,76,0.02246255
+1001-2000,Powell + seccion dorada,77,0.02233398
+1001-2000,Powell + seccion dorada,78,0.02235987
+1001-2000,Powell + seccion dorada,79,0.02224573
+1001-2000,Powell + seccion dorada,80,0.02244071
+1001-2000,Powell + seccion dorada,81,0.02242731
+1001-2000,Powell + seccion dorada,82,0.02239318
+1001-2000,Powell + seccion dorada,83,0.02246553
+1001-2000,Powell + seccion dorada,84,0.02245605
+1001-2000,Powell + seccion dorada,85,0.02245605
+1001-2000,Powell + seccion dorada,86,0.02246456
+1001-2000,Powell + seccion dorada,87,0.02246805
+1001-2000,Powell + seccion dorada,88,0.02245639
+1001-2000,Powell + seccion dorada,89,0.02246639
+1001-2000,Powell + seccion dorada,90,0.02246673
+1001-2000,Powell + seccion dorada,91,0.02246805
+1001-2000,Powell + seccion dorada,92,0.02237243
+1001-2000,Powell + seccion dorada,93,0.02238069
+1001-2000,Powell + seccion dorada,94,0.02233053
+1001-2000,Powell + seccion dorada,95,0.02245207
+1001-2000,Powell + seccion dorada,96,0.02242574
+1001-2000,Powell + seccion dorada,97,0.02244095
+1001-2000,Powell + seccion dorada,98,0.02246495
+1001-2000,Powell + seccion dorada,99,0.02244271
+1001-2000,Powell + seccion dorada,100,0.02245428
+1001-2000,Powell + seccion dorada,101,0.02246587
+1001-2000,Powell + seccion dorada,102,0.02246051
+1001-2000,Powell + seccion dorada,103,0.02246703
+1001-2000,Powell + seccion dorada,104,0.02246551
+1001-2000,Powell + seccion dorada,105,0.02247087
+1001-2000,Powell + seccion dorada,106,0.02246794
+1001-2000,Powell + seccion dorada,107,0.02235882
+1001-2000,Powell + seccion dorada,108,0.02233122
+1001-2000,Powell + seccion dorada,109,0.02225493
+1001-2000,Powell + seccion dorada,110,0.02244409
+1001-2000,Powell + seccion dorada,111,0.02243464
+1001-2000,Powell + seccion dorada,112,0.02238965
+1001-2000,Powell + seccion dorada,113,0.02246261
+1001-2000,Powell + seccion dorada,114,0.02245976
+1001-2000,Powell + seccion dorada,115,0.02245230
+1001-2000,Powell + seccion dorada,116,0.02246639
+1001-2000,Powell + seccion dorada,117,0.02245639
+1001-2000,Powell + seccion dorada,118,0.02246553
+1001-2000,Powell + seccion dorada,119,0.02246805
+1001-2000,Powell + seccion dorada,120,0.02246673
+1001-2000,Powell + seccion dorada,121,0.02246805
+1001-2000,Powell + seccion dorada,122,0.02235882
+1001-2000,Powell + seccion dorada,123,0.02233122
+1001-2000,Powell + seccion dorada,124,0.02225493
+1001-2000,Powell + seccion dorada,125,0.02244409
+1001-2000,Powell + seccion dorada,126,0.02243464
+1001-2000,Powell + seccion dorada,127,0.02238965
+1001-2000,Powell + seccion dorada,128,0.02246261
+1001-2000,Powell + seccion dorada,129,0.02245976
+1001-2000,Powell + seccion dorada,130,0.02245230
+1001-2000,Powell + seccion dorada,131,0.02246639
+1001-2000,Powell + seccion dorada,132,0.02245639
+1001-2000,Powell + seccion dorada,133,0.02246553
+1001-2000,Powell + seccion dorada,134,0.02246805
+1001-2000,Powell + seccion dorada,135,0.02246673
+1001-2000,Powell + seccion dorada,136,0.02246805
+1001-2000,Powell + seccion dorada,137,0.02237243
+1001-2000,Powell + seccion dorada,138,0.02238069
+1001-2000,Powell + seccion dorada,139,0.02233053
+1001-2000,Powell + seccion dorada,140,0.02245207
+1001-2000,Powell + seccion dorada,141,0.02242574
+1001-2000,Powell + seccion dorada,142,0.02244095
+1001-2000,Powell + seccion dorada,143,0.02246495
+1001-2000,Powell + seccion dorada,144,0.02244271
+1001-2000,Powell + seccion dorada,145,0.02245428
+1001-2000,Powell + seccion dorada,146,0.02246587
+1001-2000,Powell + seccion dorada,147,0.02246051
+1001-2000,Powell + seccion dorada,148,0.02246703
+1001-2000,Powell + seccion dorada,149,0.02246551
+1001-2000,Powell + seccion dorada,150,0.02247087
+1001-2000,Powell + seccion dorada,151,0.02246794
+1001-2000,Powell + seccion dorada,152,0.02235882
+1001-2000,Powell + seccion dorada,153,0.02233122
+1001-2000,Powell + seccion dorada,154,0.02225493
+1001-2000,Powell + seccion dorada,155,0.02244409
+1001-2000,Powell + seccion dorada,156,0.02243464
+1001-2000,Powell + seccion dorada,157,0.02238965
+1001-2000,Powell + seccion dorada,158,0.02246261
+1001-2000,Powell + seccion dorada,159,0.02245976
+1001-2000,Powell + seccion dorada,160,0.02245230
+1001-2000,Powell + seccion dorada,161,0.02246639
+1001-2000,Powell + seccion dorada,162,0.02245639
+1001-2000,Powell + seccion dorada,163,0.02246553
+1001-2000,Powell + seccion dorada,164,0.02246805
+1001-2000,Powell + seccion dorada,165,0.02246673
+1001-2000,Powell + seccion dorada,166,0.02246805
+1001-2000,Cauchy h=1e-4,1,0.02142456
+1001-2000,Cauchy h=1e-4,2,0.02142370
+1001-2000,Cauchy h=1e-4,3,0.02142199
+1001-2000,Cauchy h=1e-4,4,0.02142199
+1001-2000,Cauchy h=1e-4,5,0.02142370
+1001-2000,Cauchy h=1e-4,6,0.02142199
+1001-2000,Cauchy h=1e-4,7,0.02142456
+1001-2000,Cauchy h=1e-4,8,0.02146959
+1001-2000,Cauchy h=1e-4,9,0.02153198
+1001-2000,Cauchy h=1e-4,10,0.02153577
+1001-2000,Cauchy h=1e-4,11,0.02155427
+1001-2000,Cauchy h=1e-4,12,0.02157601
+1001-2000,Cauchy h=1e-4,13,0.02158116
+1001-2000,Cauchy h=1e-4,14,0.02157639
+1001-2000,Cauchy h=1e-4,15,0.02158017
+1001-2000,Cauchy h=1e-4,16,0.02157934
+1001-2000,Cauchy h=1e-4,17,0.02158122
+1001-2000,Cauchy h=1e-4,18,0.02157704
+1001-2000,Cauchy h=1e-4,19,0.02157890
+1001-2000,Cauchy h=1e-4,20,0.02157862
+1001-2000,Cauchy h=1e-4,21,0.02157862
+1001-2000,Cauchy h=1e-4,22,0.02157971
+1001-2000,Cauchy h=1e-4,23,0.02157971
+1001-2000,Cauchy h=1e-4,24,0.02157902
+1001-2000,Cauchy h=1e-4,25,0.02157971
+1001-2000,Cauchy h=1e-4,26,0.02157862
+1001-2000,Cauchy h=1e-4,27,0.02152248
+1001-2000,Cauchy h=1e-4,28,0.02147935
+1001-2000,Cauchy h=1e-4,29,0.02156072
+1001-2000,Cauchy h=1e-4,30,0.02156602
+1001-2000,Cauchy h=1e-4,31,0.02155816
+1001-2000,Cauchy h=1e-4,32,0.02153696
+1001-2000,Cauchy h=1e-4,33,0.02156057
+1001-2000,Cauchy h=1e-4,34,0.02156510
+1001-2000,Cauchy h=1e-4,35,0.02157359
+1001-2000,Cauchy h=1e-4,36,0.02157812
+1001-2000,Cauchy h=1e-4,37,0.02156901
+1001-2000,Cauchy h=1e-4,38,0.02157715
+1001-2000,Cauchy h=1e-4,39,0.02157977
+1001-2000,Cauchy h=1e-4,40,0.02157977
+1001-2000,Cauchy h=1e-4,41,0.02157977
+1001-2000,Cauchy h=1e-4,42,0.02157866
+1001-2000,Cauchy h=1e-4,43,0.02157959
+1001-2000,Cauchy h=1e-4,44,0.02157977
+1001-2000,Cauchy h=1e-4,45,0.02157811
+1001-2000,Cauchy h=1e-4,46,0.02125614
+1001-2000,Cauchy h=1e-4,47,0.02109111
+1001-2000,Cauchy h=1e-4,48,0.02134683
+1001-2000,Cauchy h=1e-4,49,0.02138504
+1001-2000,Cauchy h=1e-4,50,0.02145792
+1001-2000,Cauchy h=1e-4,51,0.02151894
+1001-2000,Cauchy h=1e-4,52,0.02153015
+1001-2000,Cauchy h=1e-4,53,0.02154012
+1001-2000,Cauchy h=1e-4,54,0.02155040
+1001-2000,Cauchy h=1e-4,55,0.02157021
+1001-2000,Cauchy h=1e-4,56,0.02157504
+1001-2000,Cauchy h=1e-4,57,0.02157690
+1001-2000,Cauchy h=1e-4,58,0.02157753
+1001-2000,Cauchy h=0.25,1,0.02142456
+1001-2000,Cauchy h=0.25,2,0.02140261
+1001-2000,Cauchy h=0.25,3,0.02147055
+1001-2000,Cauchy h=0.25,4,0.02157587
+1001-2000,Cauchy h=0.25,5,0.02124870
+1001-2000,Cauchy h=0.25,6,0.02127402
+1001-2000,Cauchy h=0.25,7,0.02159691
+1001-2000,Cauchy h=0.25,8,0.02180046
+1001-2000,Cauchy h=0.25,9,0.02205548
+1001-2000,Cauchy h=0.25,10,0.02216633
+1001-2000,Cauchy h=0.25,11,0.02221537
+1001-2000,Cauchy h=0.25,12,0.02226024
+1001-2000,Cauchy h=0.25,13,0.02228951
+1001-2000,Cauchy h=0.25,14,0.02229363
+1001-2000,Cauchy h=0.25,15,0.02230332
+1001-2000,Cauchy h=0.25,16,0.02230278
+1001-2000,Cauchy h=0.25,17,0.02229877
+1001-2000,Cauchy h=0.25,18,0.02230293
+1001-2000,Cauchy h=0.25,19,0.02229649
+1001-2000,Cauchy h=0.25,20,0.02230133
+1001-2000,Cauchy h=0.25,21,0.02221766
+1001-2000,Cauchy h=0.25,22,0.02230077
+1001-2000,Cauchy h=0.25,23,0.02231995
+1001-2000,Cauchy h=0.25,24,0.02222514
+1001-2000,Cauchy h=0.25,25,0.02217420
+1001-2000,Cauchy h=0.25,26,0.02239115
+1001-2000,Cauchy h=0.25,27,0.02242267
+1001-2000,Cauchy h=0.25,28,0.02233458
+1001-2000,Cauchy h=0.25,29,0.02236785
+1001-2000,Cauchy h=0.25,30,0.02235962
+1001-2000,Cauchy h=0.25,31,0.02240820
+1001-2000,Cauchy h=0.25,32,0.02240269
+1001-2000,Cauchy h=0.25,33,0.02242616
+1001-2000,Cauchy h=0.25,34,0.02242392
+1001-2000,Cauchy h=0.25,35,0.02242168
+1001-2000,Cauchy h=0.25,36,0.02241886
+1001-2000,Cauchy h=0.25,37,0.02242743
+1001-2000,Cauchy h=0.25,38,0.02242760
+1001-2000,Cauchy h=0.25,39,0.02242892
+1001-2000,Cauchy h=0.25,40,0.02242322
+1001-2000,Cauchy h=0.25,41,0.02242472
+1001-2000,Cauchy h=0.25,42,0.02238573
+1001-2000,Cauchy h=0.25,43,0.02244194
+1001-2000,Cauchy h=0.25,44,0.02233769
+1001-2000,Cauchy h=0.25,45,0.02234333
+1001-2000,Cauchy h=0.25,46,0.02242243
+1001-2000,Cauchy h=0.25,47,0.02237773
+1001-2000,Cauchy h=0.25,48,0.02242220
+1001-2000,Cauchy h=0.25,49,0.02237540
+1001-2000,Cauchy h=0.25,50,0.02242503
+1001-2000,Cauchy h=0.25,51,0.02243189
+1001-2000,Cauchy h=0.25,52,0.02243358
+1001-2000,Cauchy h=0.25,53,0.02241896
+1001-2000,Cauchy h=0.25,54,0.02242709
+1001-2000,Cauchy h=0.25,55,0.02243575
+1001-2000,Cauchy h=0.25,56,0.02242722
+1001-2000,Cauchy h=0.25,57,0.02243604
+1001-2000,Cauchy h=0.25,58,0.02243634
+1001-2000,Cauchy h=0.25,59,0.02237411
+1001-2000,Cauchy h=0.25,60,0.02239513
+1001-2000,Cauchy h=0.25,61,0.02241799
+1001-2000,Cauchy h=0.25,62,0.02241063
+1001-2000,Cauchy h=0.25,63,0.02233490
+1001-2000,Cauchy h=0.25,64,0.02232394
+1001-2000,Cauchy h=0.25,65,0.02238327
+1001-2000,Cauchy h=0.25,66,0.02231955
+1001-2000,Cauchy h=0.25,67,0.02235506
+1001-2000,Cauchy h=0.25,68,0.02234834
+1001-2000,Cauchy h=0.25,69,0.02235319
+1001-2000,Cauchy h=0.25,70,0.02237450
+1001-2000,Cauchy h=0.25,71,0.02237155
+1001-2000,Cauchy h=0.25,72,0.02237729
+1001-2000,Cauchy h=0.25,73,0.02238005
+1001-2000,Cauchy h=0.25,74,0.02237667
+1001-2000,Cauchy h=0.25,75,0.02237467
+1001-2000,Cauchy h=0.25,76,0.02237873
+1001-2000,Cauchy h=0.25,77,0.02238239
+2001-3000,Hooke-Jeeves,1,0.02125439
+2001-3000,Hooke-Jeeves,2,0.02124919
+2001-3000,Hooke-Jeeves,3,0.02138171
+2001-3000,Hooke-Jeeves,4,0.02173190
+2001-3000,Hooke-Jeeves,5,0.02144499
+2001-3000,Hooke-Jeeves,6,0.02204038
+2001-3000,Hooke-Jeeves,7,0.02233124
+2001-3000,Hooke-Jeeves,8,0.02235225
+2001-3000,Hooke-Jeeves,9,0.02234628
+2001-3000,Hooke-Jeeves,10,0.02237156
+2001-3000,Hooke-Jeeves,11,0.02204038
+2001-3000,Hooke-Jeeves,12,0.02204038
+2001-3000,Hooke-Jeeves,13,0.02204038
+2001-3000,Hooke-Jeeves,14,0.02196956
+2001-3000,Hooke-Jeeves,15,0.02207869
+2001-3000,Hooke-Jeeves,16,0.02213049
+2001-3000,Hooke-Jeeves,17,0.02233124
+2001-3000,Hooke-Jeeves,18,0.02225606
+2001-3000,Hooke-Jeeves,19,0.02233124
+2001-3000,Hooke-Jeeves,20,0.02235225
+2001-3000,Hooke-Jeeves,21,0.02233848
+2001-3000,Hooke-Jeeves,22,0.02204038
+2001-3000,Hooke-Jeeves,23,0.02204038
+2001-3000,Hooke-Jeeves,24,0.02233848
+2001-3000,Hooke-Jeeves,25,0.02237283
+2001-3000,Hooke-Jeeves,26,0.02237732
+2001-3000,Hooke-Jeeves,27,0.02223326
+2001-3000,Hooke-Jeeves,28,0.02223326
+2001-3000,Hooke-Jeeves,29,0.02233124
+2001-3000,Hooke-Jeeves,30,0.02234874
+2001-3000,Hooke-Jeeves,31,0.02233635
+2001-3000,Hooke-Jeeves,32,0.02237732
+2001-3000,Hooke-Jeeves,33,0.02223326
+2001-3000,Hooke-Jeeves,34,0.02223326
+2001-3000,Hooke-Jeeves,35,0.02234154
+2001-3000,Hooke-Jeeves,36,0.02233124
+2001-3000,Hooke-Jeeves,37,0.02234874
+2001-3000,Hooke-Jeeves,38,0.02237283
+2001-3000,Hooke-Jeeves,39,0.02223326
+2001-3000,Hooke-Jeeves,40,0.02223326
+2001-3000,Hooke-Jeeves,41,0.02235767
+2001-3000,Hooke-Jeeves,42,0.02232475
+2001-3000,Hooke-Jeeves,43,0.02236393
+2001-3000,Hooke-Jeeves,44,0.02237952
+2001-3000,Hooke-Jeeves,45,0.02229144
+2001-3000,Hooke-Jeeves,46,0.02229144
+2001-3000,Hooke-Jeeves,47,0.02237283
+2001-3000,Hooke-Jeeves,48,0.02235225
+2001-3000,Hooke-Jeeves,49,0.02231879
+2001-3000,Hooke-Jeeves,50,0.02237952
+2001-3000,Hooke-Jeeves,51,0.02229144
+2001-3000,Hooke-Jeeves,52,0.02229144
+2001-3000,Hooke-Jeeves,53,0.02234843
+2001-3000,Hooke-Jeeves,54,0.02232867
+2001-3000,Hooke-Jeeves,55,0.02237732
+2001-3000,Hooke-Jeeves,56,0.02237283
+2001-3000,Hooke-Jeeves,57,0.02229144
+2001-3000,Hooke-Jeeves,58,0.02229144
+2001-3000,Hooke-Jeeves,59,0.02234370
+2001-3000,Hooke-Jeeves,60,0.02234845
+2001-3000,Hooke-Jeeves,61,0.02237472
+2001-3000,Hooke-Jeeves,62,0.02237977
+2001-3000,Hooke-Jeeves,63,0.02231681
+2001-3000,Hooke-Jeeves,64,0.02231681
+2001-3000,Hooke-Jeeves,65,0.02237283
+2001-3000,Hooke-Jeeves,66,0.02235741
+2001-3000,Hooke-Jeeves,67,0.02234874
+2001-3000,Hooke-Jeeves,68,0.02237977
+2001-3000,Hooke-Jeeves,69,0.02231681
+2001-3000,Hooke-Jeeves,70,0.02231681
+2001-3000,Hooke-Jeeves,71,0.02234628
+2001-3000,Hooke-Jeeves,72,0.02234969
+2001-3000,Hooke-Jeeves,73,0.02237952
+2001-3000,Hooke-Jeeves,74,0.02237283
+2001-3000,Hooke-Jeeves,75,0.02231681
+2001-3000,Hooke-Jeeves,76,0.02231681
+2001-3000,Hooke-Jeeves,77,0.02235894
+2001-3000,Hooke-Jeeves,78,0.02236719
+2001-3000,Hooke-Jeeves,79,0.02238414
+2001-3000,Hooke-Jeeves,80,0.02234554
+2001-3000,Hooke-Jeeves,81,0.02234554
+2001-3000,Hooke-Jeeves,82,0.02237952
+2001-3000,Hooke-Jeeves,83,0.02236776
+2001-3000,Hooke-Jeeves,84,0.02236320
+2001-3000,Hooke-Jeeves,85,0.02237658
+2001-3000,Hooke-Jeeves,86,0.02238414
+2001-3000,Hooke-Jeeves,87,0.02234554
+2001-3000,Hooke-Jeeves,88,0.02234554
+2001-3000,Hooke-Jeeves,89,0.02236612
+2001-3000,Hooke-Jeeves,90,0.02237048
+2001-3000,Hooke-Jeeves,91,0.02237952
+2001-3000,Hooke-Jeeves,92,0.02237977
+2001-3000,Hooke-Jeeves,93,0.02234554
+2001-3000,Hooke-Jeeves,94,0.02234554
+2001-3000,Hooke-Jeeves,95,0.02237283
+2001-3000,Hooke-Jeeves,96,0.02237916
+2001-3000,Hooke-Jeeves,97,0.02237761
+2001-3000,Hooke-Jeeves,98,0.02237802
+2001-3000,Hooke-Jeeves,99,0.02236132
+2001-3000,Hooke-Jeeves,100,0.02236132
+2001-3000,Nelder-Mead,1,0.02125439
+2001-3000,Nelder-Mead,2,0.02124919
+2001-3000,Nelder-Mead,3,0.02161879
+2001-3000,Nelder-Mead,4,0.02105272
+2001-3000,Nelder-Mead,5,0.02181117
+2001-3000,Nelder-Mead,6,0.02207562
+2001-3000,Nelder-Mead,7,0.02216398
+2001-3000,Nelder-Mead,8,0.02235225
+2001-3000,Nelder-Mead,9,0.02222322
+2001-3000,Nelder-Mead,10,0.02189091
+2001-3000,Nelder-Mead,11,0.02207897
+2001-3000,Nelder-Mead,12,0.02229027
+2001-3000,Nelder-Mead,13,0.02213745
+2001-3000,Nelder-Mead,14,0.02224329
+2001-3000,Nelder-Mead,15,0.02211959
+2001-3000,Nelder-Mead,16,0.02229408
+2001-3000,Nelder-Mead,17,0.02224773
+2001-3000,Nelder-Mead,18,0.02230200
+2001-3000,Nelder-Mead,19,0.02225031
+2001-3000,Nelder-Mead,20,0.02235095
+2001-3000,Nelder-Mead,21,0.02225382
+2001-3000,Nelder-Mead,22,0.02232452
+2001-3000,Nelder-Mead,23,0.02230892
+2001-3000,Nelder-Mead,24,0.02232241
+2001-3000,Nelder-Mead,25,0.02232606
+2001-3000,Nelder-Mead,26,0.02234302
+2001-3000,Nelder-Mead,27,0.02230807
+2001-3000,Nelder-Mead,28,0.02233143
+2001-3000,Nelder-Mead,29,0.02232381
+2001-3000,Nelder-Mead,30,0.02234448
+2001-3000,Nelder-Mead,31,0.02232198
+2001-3000,Nelder-Mead,32,0.02235565
+2001-3000,Nelder-Mead,33,0.02232921
+2001-3000,Nelder-Mead,34,0.02233612
+2001-3000,Nelder-Mead,35,0.02234833
+2001-3000,Nelder-Mead,36,0.02235153
+2001-3000,Nelder-Mead,37,0.02235665
+2001-3000,Nelder-Mead,38,0.02234253
+2001-3000,Nelder-Mead,39,0.02234405
+2001-3000,Nelder-Mead,40,0.02235776
+2001-3000,Nelder-Mead,41,0.02236154
+2001-3000,Nelder-Mead,42,0.02233727
+2001-3000,Nelder-Mead,43,0.02236367
+2001-3000,Nelder-Mead,44,0.02235521
+2001-3000,Nelder-Mead,45,0.02235467
+2001-3000,Nelder-Mead,46,0.02235314
+2001-3000,Nelder-Mead,47,0.02235814
+2001-3000,Nelder-Mead,48,0.02236247
+2001-3000,Nelder-Mead,49,0.02236024
+2001-3000,Nelder-Mead,50,0.02236699
+2001-3000,Nelder-Mead,51,0.02236981
+2001-3000,Nelder-Mead,52,0.02237067
+2001-3000,Nelder-Mead,53,0.02235279
+2001-3000,Nelder-Mead,54,0.02236934
+2001-3000,Nelder-Mead,55,0.02237115
+2001-3000,Nelder-Mead,56,0.02235759
+2001-3000,Nelder-Mead,57,0.02236968
+2001-3000,Nelder-Mead,58,0.02237922
+2001-3000,Nelder-Mead,59,0.02235405
+2001-3000,Nelder-Mead,60,0.02237835
+2001-3000,Nelder-Mead,61,0.02237628
+2001-3000,Nelder-Mead,62,0.02237835
+2001-3000,Nelder-Mead,63,0.02236155
+2001-3000,Nelder-Mead,64,0.02237748
+2001-3000,Nelder-Mead,65,0.02237036
+2001-3000,Nelder-Mead,66,0.02237872
+2001-3000,Powell + seccion dorada,1,0.02125439
+2001-3000,Powell + seccion dorada,2,0.02133838
+2001-3000,Powell + seccion dorada,3,0.02123137
+2001-3000,Powell + seccion dorada,4,0.02140519
+2001-3000,Powell + seccion dorada,5,0.02147094
+2001-3000,Powell + seccion dorada,6,0.02149980
+2001-3000,Powell + seccion dorada,7,0.02154895
+2001-3000,Powell + seccion dorada,8,0.02156164
+2001-3000,Powell + seccion dorada,9,0.02158158
+2001-3000,Powell + seccion dorada,10,0.02158238
+2001-3000,Powell + seccion dorada,11,0.02158814
+2001-3000,Powell + seccion dorada,12,0.02159588
+2001-3000,Powell + seccion dorada,13,0.02159453
+2001-3000,Powell + seccion dorada,14,0.02159348
+2001-3000,Powell + seccion dorada,15,0.02160094
+2001-3000,Powell + seccion dorada,16,0.02159737
+2001-3000,Powell + seccion dorada,17,0.02140495
+2001-3000,Powell + seccion dorada,18,0.02168574
+2001-3000,Powell + seccion dorada,19,0.02183469
+2001-3000,Powell + seccion dorada,20,0.02188649
+2001-3000,Powell + seccion dorada,21,0.02191749
+2001-3000,Powell + seccion dorada,22,0.02193957
+2001-3000,Powell + seccion dorada,23,0.02194949
+2001-3000,Powell + seccion dorada,24,0.02196416
+2001-3000,Powell + seccion dorada,25,0.02196383
+2001-3000,Powell + seccion dorada,26,0.02195502
+2001-3000,Powell + seccion dorada,27,0.02196043
+2001-3000,Powell + seccion dorada,28,0.02196280
+2001-3000,Powell + seccion dorada,29,0.02196283
+2001-3000,Powell + seccion dorada,30,0.02196341
+2001-3000,Powell + seccion dorada,31,0.02196379
+2001-3000,Powell + seccion dorada,32,0.02204033
+2001-3000,Powell + seccion dorada,33,0.02185517
+2001-3000,Powell + seccion dorada,34,0.02212976
+2001-3000,Powell + seccion dorada,35,0.02220466
+2001-3000,Powell + seccion dorada,36,0.02221865
+2001-3000,Powell + seccion dorada,37,0.02227860
+2001-3000,Powell + seccion dorada,38,0.02229406
+2001-3000,Powell + seccion dorada,39,0.02231033
+2001-3000,Powell + seccion dorada,40,0.02230675
+2001-3000,Powell + seccion dorada,41,0.02230037
+2001-3000,Powell + seccion dorada,42,0.02230153
+2001-3000,Powell + seccion dorada,43,0.02230811
+2001-3000,Powell + seccion dorada,44,0.02230522
+2001-3000,Powell + seccion dorada,45,0.02231125
+2001-3000,Powell + seccion dorada,46,0.02231273
+2001-3000,Powell + seccion dorada,47,0.02223181
+2001-3000,Powell + seccion dorada,48,0.02228714
+2001-3000,Powell + seccion dorada,49,0.02223169
+2001-3000,Powell + seccion dorada,50,0.02229703
+2001-3000,Powell + seccion dorada,51,0.02230005
+2001-3000,Powell + seccion dorada,52,0.02226291
+2001-3000,Powell + seccion dorada,53,0.02230386
+2001-3000,Powell + seccion dorada,54,0.02230616
+2001-3000,Powell + seccion dorada,55,0.02230521
+2001-3000,Powell + seccion dorada,56,0.02230778
+2001-3000,Powell + seccion dorada,57,0.02230482
+2001-3000,Powell + seccion dorada,58,0.02230836
+2001-3000,Powell + seccion dorada,59,0.02231187
+2001-3000,Powell + seccion dorada,60,0.02231210
+2001-3000,Powell + seccion dorada,61,0.02231122
+2001-3000,Powell + seccion dorada,62,0.02230467
+2001-3000,Powell + seccion dorada,63,0.02230574
+2001-3000,Powell + seccion dorada,64,0.02230184
+2001-3000,Powell + seccion dorada,65,0.02230865
+2001-3000,Powell + seccion dorada,66,0.02230700
+2001-3000,Powell + seccion dorada,67,0.02230718
+2001-3000,Powell + seccion dorada,68,0.02231273
+2001-3000,Powell + seccion dorada,69,0.02231235
+2001-3000,Powell + seccion dorada,70,0.02231045
+2001-3000,Powell + seccion dorada,71,0.02231273
+2001-3000,Powell + seccion dorada,72,0.02231016
+2001-3000,Powell + seccion dorada,73,0.02231273
+2001-3000,Powell + seccion dorada,74,0.02231030
+2001-3000,Powell + seccion dorada,75,0.02231273
+2001-3000,Powell + seccion dorada,76,0.02231273
+2001-3000,Powell + seccion dorada,77,0.02221015
+2001-3000,Powell + seccion dorada,78,0.02220236
+2001-3000,Powell + seccion dorada,79,0.02213077
+2001-3000,Powell + seccion dorada,80,0.02231273
+2001-3000,Powell + seccion dorada,81,0.02228711
+2001-3000,Powell + seccion dorada,82,0.02229007
+2001-3000,Powell + seccion dorada,83,0.02230257
+2001-3000,Powell + seccion dorada,84,0.02230464
+2001-3000,Powell + seccion dorada,85,0.02232429
+2001-3000,Powell + seccion dorada,86,0.02230808
+2001-3000,Powell + seccion dorada,87,0.02232182
+2001-3000,Powell + seccion dorada,88,0.02231479
+2001-3000,Powell + seccion dorada,89,0.02232337
+2001-3000,Powell + seccion dorada,90,0.02231889
+2001-3000,Powell + seccion dorada,91,0.02232112
+2001-3000,Powell + seccion dorada,92,0.02225736
+2001-3000,Powell + seccion dorada,93,0.02225969
+2001-3000,Powell + seccion dorada,94,0.02221913
+2001-3000,Powell + seccion dorada,95,0.02230451
+2001-3000,Powell + seccion dorada,96,0.02231834
+2001-3000,Powell + seccion dorada,97,0.02228722
+2001-3000,Powell + seccion dorada,98,0.02230162
+2001-3000,Powell + seccion dorada,99,0.02230577
+2001-3000,Powell + seccion dorada,100,0.02230771
+2001-3000,Powell + seccion dorada,101,0.02231674
+2001-3000,Powell + seccion dorada,102,0.02231909
+2001-3000,Powell + seccion dorada,103,0.02231883
+2001-3000,Powell + seccion dorada,104,0.02231703
+2001-3000,Powell + seccion dorada,105,0.02231761
+2001-3000,Powell + seccion dorada,106,0.02231756
+2001-3000,Powell + seccion dorada,107,0.02221545
+2001-3000,Powell + seccion dorada,108,0.02220944
+2001-3000,Powell + seccion dorada,109,0.02210774
+2001-3000,Powell + seccion dorada,110,0.02230404
+2001-3000,Powell + seccion dorada,111,0.02230046
+2001-3000,Powell + seccion dorada,112,0.02226519
+2001-3000,Powell + seccion dorada,113,0.02230992
+2001-3000,Powell + seccion dorada,114,0.02231317
+2001-3000,Powell + seccion dorada,115,0.02231337
+2001-3000,Powell + seccion dorada,116,0.02230508
+2001-3000,Powell + seccion dorada,117,0.02231088
+2001-3000,Powell + seccion dorada,118,0.02230539
+2001-3000,Powell + seccion dorada,119,0.02231378
+2001-3000,Powell + seccion dorada,120,0.02231031
+2001-3000,Powell + seccion dorada,121,0.02231397
+2001-3000,Powell + seccion dorada,122,0.02220944
+2001-3000,Powell + seccion dorada,123,0.02221545
+2001-3000,Powell + seccion dorada,124,0.02210774
+2001-3000,Powell + seccion dorada,125,0.02230404
+2001-3000,Powell + seccion dorada,126,0.02230046
+2001-3000,Powell + seccion dorada,127,0.02226519
+2001-3000,Powell + seccion dorada,128,0.02230992
+2001-3000,Powell + seccion dorada,129,0.02231317
+2001-3000,Powell + seccion dorada,130,0.02231337
+2001-3000,Powell + seccion dorada,131,0.02230508
+2001-3000,Powell + seccion dorada,132,0.02231088
+2001-3000,Powell + seccion dorada,133,0.02230539
+2001-3000,Powell + seccion dorada,134,0.02231378
+2001-3000,Powell + seccion dorada,135,0.02231031
+2001-3000,Powell + seccion dorada,136,0.02231397
+2001-3000,Powell + seccion dorada,137,0.02225736
+2001-3000,Powell + seccion dorada,138,0.02225969
+2001-3000,Powell + seccion dorada,139,0.02221913
+2001-3000,Powell + seccion dorada,140,0.02230451
+2001-3000,Powell + seccion dorada,141,0.02231834
+2001-3000,Powell + seccion dorada,142,0.02228722
+2001-3000,Powell + seccion dorada,143,0.02230162
+2001-3000,Powell + seccion dorada,144,0.02230577
+2001-3000,Powell + seccion dorada,145,0.02230771
+2001-3000,Powell + seccion dorada,146,0.02231674
+2001-3000,Powell + seccion dorada,147,0.02231909
+2001-3000,Powell + seccion dorada,148,0.02231883
+2001-3000,Powell + seccion dorada,149,0.02231703
+2001-3000,Powell + seccion dorada,150,0.02231761
+2001-3000,Powell + seccion dorada,151,0.02231756
+2001-3000,Powell + seccion dorada,152,0.02221545
+2001-3000,Powell + seccion dorada,153,0.02220944
+2001-3000,Powell + seccion dorada,154,0.02210774
+2001-3000,Powell + seccion dorada,155,0.02230404
+2001-3000,Powell + seccion dorada,156,0.02230046
+2001-3000,Powell + seccion dorada,157,0.02226519
+2001-3000,Powell + seccion dorada,158,0.02230992
+2001-3000,Powell + seccion dorada,159,0.02231317
+2001-3000,Powell + seccion dorada,160,0.02231337
+2001-3000,Powell + seccion dorada,161,0.02230508
+2001-3000,Powell + seccion dorada,162,0.02231088
+2001-3000,Powell + seccion dorada,163,0.02230539
+2001-3000,Powell + seccion dorada,164,0.02231378
+2001-3000,Powell + seccion dorada,165,0.02231031
+2001-3000,Powell + seccion dorada,166,0.02231397
+2001-3000,Cauchy h=1e-4,1,0.02125439
+2001-3000,Cauchy h=1e-4,2,0.02125788
+2001-3000,Cauchy h=1e-4,3,0.02125439
+2001-3000,Cauchy h=1e-4,4,0.02125379
+2001-3000,Cauchy h=1e-4,5,0.02125788
+2001-3000,Cauchy h=1e-4,6,0.02125439
+2001-3000,Cauchy h=1e-4,7,0.02125379
+2001-3000,Cauchy h=1e-4,8,0.02109110
+2001-3000,Cauchy h=1e-4,9,0.02108248
+2001-3000,Cauchy h=1e-4,10,0.02114595
+2001-3000,Cauchy h=1e-4,11,0.02114849
+2001-3000,Cauchy h=1e-4,12,0.02120413
+2001-3000,Cauchy h=1e-4,13,0.02123802
+2001-3000,Cauchy h=1e-4,14,0.02123331
+2001-3000,Cauchy h=1e-4,15,0.02122412
+2001-3000,Cauchy h=1e-4,16,0.02122777
+2001-3000,Cauchy h=1e-4,17,0.02123522
+2001-3000,Cauchy h=1e-4,18,0.02123513
+2001-3000,Cauchy h=1e-4,19,0.02123606
+2001-3000,Cauchy h=1e-4,20,0.02123504
+2001-3000,Cauchy h=0.25,1,0.02125439
+2001-3000,Cauchy h=0.25,2,0.02123887
+2001-3000,Cauchy h=0.25,3,0.02135205
+2001-3000,Cauchy h=0.25,4,0.02140009
+2001-3000,Cauchy h=0.25,5,0.02107445
+2001-3000,Cauchy h=0.25,6,0.02116855
+2001-3000,Cauchy h=0.25,7,0.02140534
+2001-3000,Cauchy h=0.25,8,0.02167194
+2001-3000,Cauchy h=0.25,9,0.02191309
+2001-3000,Cauchy h=0.25,10,0.02202941
+2001-3000,Cauchy h=0.25,11,0.02209197
+2001-3000,Cauchy h=0.25,12,0.02211538
+2001-3000,Cauchy h=0.25,13,0.02213873
+2001-3000,Cauchy h=0.25,14,0.02213998
+2001-3000,Cauchy h=0.25,15,0.02214798
+2001-3000,Cauchy h=0.25,16,0.02215247
+2001-3000,Cauchy h=0.25,17,0.02215065
+2001-3000,Cauchy h=0.25,18,0.02215437
+2001-3000,Cauchy h=0.25,19,0.02215147
+2001-3000,Cauchy h=0.25,20,0.02215336
+2001-3000,Cauchy h=0.25,21,0.02209094
+2001-3000,Cauchy h=0.25,22,0.02212401
+2001-3000,Cauchy h=0.25,23,0.02216282
+2001-3000,Cauchy h=0.25,24,0.02207558
+2001-3000,Cauchy h=0.25,25,0.02200530
+2001-3000,Cauchy h=0.25,26,0.02224743
+2001-3000,Cauchy h=0.25,27,0.02230568
+2001-3000,Cauchy h=0.25,28,0.02228264
+2001-3000,Cauchy h=0.25,29,0.02225359
+2001-3000,Cauchy h=0.25,30,0.02234178
+2001-3000,Cauchy h=0.25,31,0.02232940
+2001-3000,Cauchy h=0.25,32,0.02231693
+2001-3000,Cauchy h=0.25,33,0.02233423
+2001-3000,Cauchy h=0.25,34,0.02233534
+2001-3000,Cauchy h=0.25,35,0.02233445
+2001-3000,Cauchy h=0.25,36,0.02233544
+2001-3000,Cauchy h=0.25,37,0.02233797
+2001-3000,Cauchy h=0.25,38,0.02234007
+2001-3000,Cauchy h=0.25,39,0.02234178
+2001-3000,Cauchy h=0.25,40,0.02232485
+2001-3000,Cauchy h=0.25,41,0.02234920
+2001-3000,Cauchy h=0.25,42,0.02235965
+2001-3000,Cauchy h=0.25,43,0.02232054
+2001-3000,Cauchy h=0.25,44,0.02224893
+2001-3000,Cauchy h=0.25,45,0.02225572
+2001-3000,Cauchy h=0.25,46,0.02233350
+2001-3000,Cauchy h=0.25,47,0.02231415
+2001-3000,Cauchy h=0.25,48,0.02232911
+2001-3000,Cauchy h=0.25,49,0.02230443
+2001-3000,Cauchy h=0.25,50,0.02233113
+2001-3000,Cauchy h=0.25,51,0.02231518
+2001-3000,Cauchy h=0.25,52,0.02233449
+2001-3000,Cauchy h=0.25,53,0.02233839
+2001-3000,Cauchy h=0.25,54,0.02233608
+2001-3000,Cauchy h=0.25,55,0.02233421
+2001-3000,Cauchy h=0.25,56,0.02233588
+2001-3000,Cauchy h=0.25,57,0.02233777
+2001-3000,Cauchy h=0.25,58,0.02233675

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="490" viewBox="0 0 1200 490" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="40.0" y="32.0" font-size="17" text-anchor="start" fill="#222" >Experimento 1: fallas en validación (1000 escenarios, semillas 10001–11000)</text>
+<text x="258.0" y="74.0" font-size="13" text-anchor="end" fill="#222" >C.U.R.</text>
+<circle cx="470.5" cy="70.0" r="5.5" fill="#999" stroke="white"/>
+<text x="258.0" y="104.0" font-size="13" text-anchor="end" fill="#222" >U.C.</text>
+<circle cx="477.2" cy="100.0" r="5.5" fill="#999" stroke="white"/>
+<text x="258.0" y="134.0" font-size="13" text-anchor="end" fill="#222" >Random</text>
+<circle cx="431.9" cy="130.0" r="5.5" fill="#999" stroke="white"/>
+<text x="258.0" y="164.0" font-size="13" text-anchor="end" fill="#222" >Constraint (C)</text>
+<circle cx="1074.5" cy="160.0" r="5.5" fill="#999" stroke="white"/>
+<text x="258.0" y="194.0" font-size="13" text-anchor="end" fill="#222" >FIFO</text>
+<circle cx="497.0" cy="190.0" r="5.5" fill="#999" stroke="white"/>
+<text x="258.0" y="224.0" font-size="13" text-anchor="end" fill="#222" >Pesos iguales</text>
+<circle cx="433.2" cy="220.0" r="5.5" fill="#999" stroke="white"/>
+<path d="M270.0 235.0H1120.0" stroke="#ccc"/>
+<text x="258.0" y="254.0" font-size="13" text-anchor="end" fill="#222" >Hooke–Jeeves</text>
+<circle cx="322.5" cy="250.0" r="5.5" fill="#0072B2" stroke="white" stroke-width="1"/>
+<circle cx="326.2" cy="250.0" r="5.5" fill="#0072B2" stroke="white" stroke-width="1"/>
+<circle cx="316.6" cy="250.0" r="5.5" fill="#0072B2" stroke="white" stroke-width="1"/>
+<path d="M321.8 240.0v20" stroke="#0072B2" stroke-width="2.5"/>
+<text x="258.0" y="284.0" font-size="13" text-anchor="end" fill="#222" >Nelder–Mead</text>
+<rect x="317.1" y="274.5" width="11.0" height="11.0" fill="#E69F00" stroke="white" stroke-width="1"/>
+<rect x="319.7" y="274.5" width="11.0" height="11.0" fill="#E69F00" stroke="white" stroke-width="1"/>
+<rect x="310.0" y="274.5" width="11.0" height="11.0" fill="#E69F00" stroke="white" stroke-width="1"/>
+<path d="M321.1 270.0v20" stroke="#E69F00" stroke-width="2.5"/>
+<text x="258.0" y="314.0" font-size="13" text-anchor="end" fill="#222" >Powell + secc. dorada</text>
+<polygon points="317.5,302.9 324.7,310.0 317.5,317.1 310.4,310.0" fill="#009E73" stroke="white" stroke-width="1"/>
+<polygon points="317.7,302.9 324.8,310.0 317.7,317.1 310.5,310.0" fill="#009E73" stroke="white" stroke-width="1"/>
+<polygon points="317.9,302.9 325.0,310.0 317.9,317.1 310.7,310.0" fill="#009E73" stroke="white" stroke-width="1"/>
+<path d="M317.7 300.0v20" stroke="#009E73" stroke-width="2.5"/>
+<text x="258.0" y="344.0" font-size="13" text-anchor="end" fill="#222" >Cauchy, h = 0.25</text>
+<polygon points="322.4,332.9 329.0,344.9 315.8,344.9" fill="#CC79A7" stroke="white" stroke-width="1"/>
+<polygon points="324.2,332.9 330.8,344.9 317.6,344.9" fill="#CC79A7" stroke="white" stroke-width="1"/>
+<polygon points="321.6,332.9 328.2,344.9 315.0,344.9" fill="#CC79A7" stroke="white" stroke-width="1"/>
+<path d="M322.7 330.0v20" stroke="#CC79A7" stroke-width="2.5"/>
+<text x="258.0" y="374.0" font-size="13" text-anchor="end" fill="#222" >Cauchy, h = 10⁻⁴</text>
+<path d="M427.7 364.5L438.7 375.5M427.7 375.5L438.7 364.5" stroke="#555555" stroke-width="3"/>
+<path d="M434.8 364.5L445.8 375.5M434.8 375.5L445.8 364.5" stroke="#555555" stroke-width="3"/>
+<path d="M427.7 364.5L438.7 375.5M427.7 375.5L438.7 364.5" stroke="#555555" stroke-width="3"/>
+<path d="M435.6 360.0v20" stroke="#555555" stroke-width="2.5"/>
+<path d="M270.0 390.0H1120.0" stroke="black"/>
+<path d="M355.5 390.0v5" stroke="black"/>
+<text x="355.5" y="410.0" font-size="12" text-anchor="middle" fill="#222" >10</text>
+<path d="M455.0 390.0v5" stroke="black"/>
+<text x="455.0" y="410.0" font-size="12" text-anchor="middle" fill="#222" >12</text>
+<path d="M554.4 390.0v5" stroke="black"/>
+<text x="554.4" y="410.0" font-size="12" text-anchor="middle" fill="#222" >14</text>
+<path d="M653.8 390.0v5" stroke="black"/>
+<text x="653.8" y="410.0" font-size="12" text-anchor="middle" fill="#222" >16</text>
+<path d="M753.2 390.0v5" stroke="black"/>
+<text x="753.2" y="410.0" font-size="12" text-anchor="middle" fill="#222" >18</text>
+<path d="M852.6 390.0v5" stroke="black"/>
+<text x="852.6" y="410.0" font-size="12" text-anchor="middle" fill="#222" >20</text>
+<path d="M952.0 390.0v5" stroke="black"/>
+<text x="952.0" y="410.0" font-size="12" text-anchor="middle" fill="#222" >22</text>
+<path d="M1051.4 390.0v5" stroke="black"/>
+<text x="1051.4" y="410.0" font-size="12" text-anchor="middle" fill="#222" >24</text>
+<path d="M470.5 52.0V390.0" stroke="#444" stroke-dasharray="5,4"/>
+<text x="464.5" y="48.0" font-size="12" text-anchor="end" fill="#222" >C.U.R.</text>
+<text x="695.0" y="434.0" font-size="14" text-anchor="middle" fill="#222" >fallas por escenario en validación (← menos = mejor; raya = media de las 3 semillas)</text>
+</svg>

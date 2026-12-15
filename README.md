@@ -35,13 +35,19 @@ En los dos experimentos, cada tarea tiene $u, r \sim U(0,1)$, una duración de 2
 1_correr_experimento1.bat        compila y corre el Experimento 1
 2_prueba_experimento2.bat        prueba rápida del Experimento 2 (K = 10)
 3_experimento2_completo.bat      Experimento 2 completo (K = 1000)
+4_hacer_graficas.bat             dibuja las gráficas a partir de los CSV de resultados
 Experimento 1/
   Experimento1_Pesos_Prioridad_Zamora.c
   datos/                         los 4 juegos de escenarios en CSV (600 000 filas cada uno)
-  resultados/                    tabla y salida de la terminal
+  resultados/                    tablas, convergencia, malla del símplex y salida de la terminal
+  graficas/                      gráficas en SVG y PNG
 Experimento 2/
   Experimento2_Fleet_DAgger_Zamora.c
   resultados/                    tablas de algoritmos y de reglas, y salida de la terminal
+  graficas/                      gráficas en SVG y PNG
+Graficas/
+  Graficas_Experimentos_Zamora.c lee los CSV de resultados y dibuja las gráficas en SVG
+  convertir_png.ps1              convierte los SVG a PNG con Microsoft Edge
 ```
 
 Los CSV de `datos/` tienen las columnas `semilla, robot, tarea, u, r, duracion, exito, paso_falla`. En el Experimento 2 los escenarios no se guardan (pesarían varios GB): el programa genera cada uno a partir de su semilla.
@@ -56,6 +62,13 @@ gcc -std=c11 -O2 -o Experimento1.exe Experimento1_Pesos_Prioridad_Zamora.c -lm
 
 gcc -std=c11 -O2 -fopenmp -o Experimento2.exe Experimento2_Fleet_DAgger_Zamora.c -lm
 .\Experimento2.exe 1 1 1 1000
+```
+
+Para las gráficas, dentro de `Graficas/`:
+
+```
+gcc -std=c11 -O2 -o Graficas.exe Graficas_Experimentos_Zamora.c -lm
+.\Graficas.exe
 ```
 
 Los argumentos son el punto inicial $(w_1, w_2, w_3)$ y, en el Experimento 2, el número de escenarios por juego $K$. Sin argumentos, el programa los pregunta.
@@ -75,6 +88,30 @@ Los argumentos son el punto inicial $(w_1, w_2, w_3)$ y, en el Experimento 2, el
 (media ± desviación estándar en los tres juegos de semillas)
 
 **Experimento 2** (parámetros de Fleet-DAgger, $K = 1000$). Con los pesos optimizados, las fallas bajan de 4.36 (C.U.R.) a entre 2.34 y 2.43 por escenario: alrededor de 45 % menos que C.U.R. y que U.C., y 35 % menos que FIFO, con $p < 10^{-90}$ (Wilcoxon). La única excepción es Cauchy con $h = 10^{-4}$ en la primera semilla, que se queda en 3.09 fallas (29 % menos que C.U.R.). El ROHE casi no cambia, porque con 10 operadores casi nadie espera y la función es prácticamente plana.
+
+### Gráficas
+
+Las dibuja `Graficas/Graficas_Experimentos_Zamora.c` a partir de los CSV de `resultados/`.
+
+**Experimento 1: dónde encuentra cada algoritmo el óptimo.** El fondo es el ROHE promedio en una malla del símplex de pesos (paso 0.05, 231 puntos); la estrella es el punto inicial normalizado.
+
+![E1 óptimos en el símplex](Experimento%201/graficas/E1_optimos_simplex.png)
+
+**Experimento 1: convergencia** (mejor ROHE encontrado hasta cada evaluación de la función objetivo).
+
+![E1 convergencia](Experimento%201/graficas/E1_convergencia.png)
+
+**Experimento 1: fallas en validación.**
+
+![E1 fallas](Experimento%201/graficas/E1_fallas.png)
+
+**Experimento 2: dónde encuentra cada algoritmo el óptimo** (parámetros de Fleet-DAgger).
+
+![E2 óptimos en el símplex](Experimento%202/graficas/E2_optimos_simplex.png)
+
+**Experimento 2: fallas en validación.**
+
+![E2 fallas](Experimento%202/graficas/E2_fallas.png)
 
 Lo que saco de los dos experimentos:
 
