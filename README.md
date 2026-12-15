@@ -105,9 +105,13 @@ Las dibuja `Graficas/Graficas_Experimentos_Zamora.c` a partir de los CSV de `res
 
 ![E1 fallas](Experimento%201/graficas/E1_fallas.png)
 
-**Experimento 2: dónde encuentra cada algoritmo el óptimo** (parámetros de Fleet-DAgger).
+**Experimento 2: dónde encuentra cada algoritmo el óptimo** (parámetros de Fleet-DAgger). Aquí el fondo está en % sobre el promedio de la malla (calculada con 50 escenarios por punto), porque el ROHE casi no cambia en todo el símplex.
 
 ![E2 óptimos en el símplex](Experimento%202/graficas/E2_optimos_simplex.png)
+
+**Experimento 2: convergencia** (mejora del mejor ROHE sobre el punto inicial, en %).
+
+![E2 convergencia](Experimento%202/graficas/E2_convergencia.png)
 
 **Experimento 2: fallas en validación.**
 

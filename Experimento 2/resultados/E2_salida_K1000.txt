@@ -28,7 +28,7 @@ Validacion Pesos iguales                ROHE = 4.970945  fallas = 3.141  tareas 
   Iteracion 11  w~ = (0.062, 0.461, 0.478)  ROHE = 4.970146  Delta = 0.007812
 El optimo es: w~ = (0.0618, 0.4606, 0.4776)
 ROHE: 4.970146 | fallas en validacion: 2.395 (45.1% menos que C.U.R.)
-Evaluaciones: 113 | tiempo: 91 s
+Evaluaciones: 113 | tiempo: 92 s
 
 --- Nelder-Mead | semillas 1-1000 ---
   Iteracion  1  w~ = (0.286, 0.429, 0.286)  ROHE = 4.970080  tamano = 0.7071
@@ -71,7 +71,7 @@ Evaluaciones: 65 | tiempo: 52 s
   Iteracion  4  w~ = (0.117, 0.821, 0.061)  ROHE = 4.970145  ciclo = 4
 El optimo es: w~ = (0.1173, 0.8214, 0.0613)
 ROHE: 4.970145 | fallas en validacion: 2.338 (46.4% menos que C.U.R.)
-Evaluaciones: 225 | tiempo: 181 s
+Evaluaciones: 225 | tiempo: 187 s
 
 --- Cauchy h=1e-4 | semillas 1-1000 ---
   Iteracion  1  w~ = (0.333, 0.333, 0.333)  ROHE = 4.969990  ||grad|| = 0.002149
@@ -79,7 +79,7 @@ Evaluaciones: 225 | tiempo: 181 s
   sin mejora: el metodo se detiene
 El optimo es: w~ = (0.2722, 0.2812, 0.4465)
 ROHE: 4.970023 | fallas en validacion: 3.086 (29.3% menos que C.U.R.)
-Evaluaciones: 39 | tiempo: 31 s
+Evaluaciones: 39 | tiempo: 38 s
 
 --- Cauchy h=0.25 | semillas 1-1000 ---
   Iteracion  1  w~ = (0.333, 0.333, 0.333)  ROHE = 4.969990  ||grad|| = 0.0004425
@@ -88,7 +88,8 @@ Evaluaciones: 39 | tiempo: 31 s
   sin mejora: el metodo se detiene
 El optimo es: w~ = (0.0200, 0.6046, 0.3754)
 ROHE: 4.970133 | fallas en validacion: 2.348 (46.2% menos que C.U.R.)
-Evaluaciones: 58 | tiempo: 46 s
+Evaluaciones: 58 | tiempo: 55 s
+Calculando la malla del simplex (231 puntos, 50 escenarios)...
 
 === Semillas 1001-2000: ROHE con pesos iguales = 4.970723 ===
 
@@ -104,7 +105,7 @@ Evaluaciones: 58 | tiempo: 46 s
   Iteracion  9  w~ = (0.010, 0.547, 0.443)  ROHE = 4.970915  Delta = 0.007812
 El optimo es: w~ = (0.0104, 0.5469, 0.4427)
 ROHE: 4.970915 | fallas en validacion: 2.366 (45.8% menos que C.U.R.)
-Evaluaciones: 101 | tiempo: 80 s
+Evaluaciones: 101 | tiempo: 98 s
 
 --- Nelder-Mead | semillas 1001-2000 ---
   Iteracion  1  w~ = (0.286, 0.429, 0.286)  ROHE = 4.970804  tamano = 0.7071
@@ -135,7 +136,7 @@ Evaluaciones: 101 | tiempo: 80 s
   Iteracion 26  w~ = (0.010, 0.546, 0.443)  ROHE = 4.970915  tamano = 0.007713
 El optimo es: w~ = (0.0104, 0.5463, 0.4433)
 ROHE: 4.970915 | fallas en validacion: 2.365 (45.8% menos que C.U.R.)
-Evaluaciones: 60 | tiempo: 48 s
+Evaluaciones: 60 | tiempo: 60 s
 
 --- Powell + seccion dorada | semillas 1001-2000 ---
   Iteracion  1  w~ = (0.098, 0.488, 0.413)  ROHE = 4.970896  ciclo = 1
@@ -145,7 +146,7 @@ Evaluaciones: 60 | tiempo: 48 s
   Iteracion  5  w~ = (0.012, 0.546, 0.442)  ROHE = 4.970913  ciclo = 5
 El optimo es: w~ = (0.0122, 0.5461, 0.4418)
 ROHE: 4.970913 | fallas en validacion: 2.355 (46.0% menos que C.U.R.)
-Evaluaciones: 286 | tiempo: 229 s
+Evaluaciones: 286 | tiempo: 296 s
 
 --- Cauchy h=1e-4 | semillas 1001-2000 ---
   Iteracion  1  w~ = (0.333, 0.333, 0.333)  ROHE = 4.970723  ||grad|| = 8.027e-05
@@ -154,7 +155,7 @@ Evaluaciones: 286 | tiempo: 229 s
   sin mejora: el metodo se detiene
 El optimo es: w~ = (0.1168, 0.5536, 0.3296)
 ROHE: 4.970897 | fallas en validacion: 2.371 (45.7% menos que C.U.R.)
-Evaluaciones: 58 | tiempo: 46 s
+Evaluaciones: 58 | tiempo: 62 s
 
 --- Cauchy h=0.25 | semillas 1001-2000 ---
   Iteracion  1  w~ = (0.333, 0.333, 0.333)  ROHE = 4.970723  ||grad|| = 0.0003713
@@ -163,7 +164,8 @@ Evaluaciones: 58 | tiempo: 46 s
   sin mejora: el metodo se detiene
 El optimo es: w~ = (0.0159, 0.7198, 0.2643)
 ROHE: 4.970902 | fallas en validacion: 2.349 (46.2% menos que C.U.R.)
-Evaluaciones: 58 | tiempo: 46 s
+Evaluaciones: 58 | tiempo: 63 s
+Calculando la malla del simplex (231 puntos, 50 escenarios)...
 
 === Semillas 2001-3000: ROHE con pesos iguales = 4.972574 ===
 
@@ -177,7 +179,7 @@ Evaluaciones: 58 | tiempo: 46 s
   Iteracion  7  w~ = (0.125, 0.500, 0.375)  ROHE = 4.972726  Delta = 0.007812
 El optimo es: w~ = (0.1250, 0.5000, 0.3750)
 ROHE: 4.972726 | fallas en validacion: 2.385 (45.3% menos que C.U.R.)
-Evaluaciones: 54 | tiempo: 44 s
+Evaluaciones: 54 | tiempo: 59 s
 
 --- Nelder-Mead | semillas 2001-3000 ---
   Iteracion  1  w~ = (0.286, 0.429, 0.286)  ROHE = 4.972671  tamano = 0.7071
@@ -202,14 +204,14 @@ Evaluaciones: 54 | tiempo: 44 s
   Iteracion 20  w~ = (0.110, 0.421, 0.470)  ROHE = 4.972735  tamano = 0.007624
 El optimo es: w~ = (0.1096, 0.4205, 0.4699)
 ROHE: 4.972735 | fallas en validacion: 2.408 (44.8% menos que C.U.R.)
-Evaluaciones: 53 | tiempo: 43 s
+Evaluaciones: 53 | tiempo: 57 s
 
 --- Powell + seccion dorada | semillas 2001-3000 ---
   Iteracion  1  w~ = (0.088, 0.491, 0.421)  ROHE = 4.972735  ciclo = 1
   Iteracion  2  w~ = (0.088, 0.491, 0.421)  ROHE = 4.972735  ciclo = 2
 El optimo es: w~ = (0.0877, 0.4910, 0.4213)
 ROHE: 4.972735 | fallas en validacion: 2.363 (45.9% menos que C.U.R.)
-Evaluaciones: 105 | tiempo: 84 s
+Evaluaciones: 105 | tiempo: 116 s
 
 --- Cauchy h=1e-4 | semillas 2001-3000 ---
   Iteracion  1  w~ = (0.333, 0.333, 0.333)  ROHE = 4.972574  ||grad|| = 0.00903
@@ -219,7 +221,7 @@ Evaluaciones: 105 | tiempo: 84 s
   sin mejora: el metodo se detiene
 El optimo es: w~ = (0.1274, 0.5127, 0.3599)
 ROHE: 4.972724 | fallas en validacion: 2.385 (45.3% menos que C.U.R.)
-Evaluaciones: 77 | tiempo: 61 s
+Evaluaciones: 77 | tiempo: 85 s
 
 --- Cauchy h=0.25 | semillas 2001-3000 ---
   Iteracion  1  w~ = (0.333, 0.333, 0.333)  ROHE = 4.972574  ||grad|| = 0.000424
@@ -232,7 +234,8 @@ Evaluaciones: 77 | tiempo: 61 s
   sin mejora: el metodo se detiene
 El optimo es: w~ = (0.1119, 0.4207, 0.4674)
 ROHE: 4.972732 | fallas en validacion: 2.391 (45.2% menos que C.U.R.)
-Evaluaciones: 134 | tiempo: 107 s
+Evaluaciones: 134 | tiempo: 148 s
+Calculando la malla del simplex (231 puntos, 50 escenarios)...
 
 
 =====================================================================================================================
@@ -240,21 +243,21 @@ TABLA DEL EXPERIMENTO 2 (Fleet-DAgger; inicio (1, 1, 1); K = 1000; validacion: s
 =====================================================================================================================
 Semillas   Algoritmo                  w1(u)   w2(r)   w3(v)   ROHE val   Fallas     -%CUR    -%U.C.    -%FIFO     p(CUR)  Evals  Tiempo
 ---------------------------------------------------------------------------------------------------------------------
-1-1000     Hooke-Jeeves              0.0618  0.4606  0.4776    4.97109    2.395     45.1%     45.7%     34.8%   1.08e-96    113     91s
+1-1000     Hooke-Jeeves              0.0618  0.4606  0.4776    4.97109    2.395     45.1%     45.7%     34.8%   1.08e-96    113     92s
 1-1000     Nelder-Mead               0.0582  0.4877  0.4541    4.97107    2.427     44.4%     45.0%     34.0%   1.25e-92     65     52s
-1-1000     Powell + seccion dorada   0.1173  0.8214  0.0613    4.97110    2.338     46.4%     47.0%     36.4%  3.96e-100    225    181s
-1-1000     Cauchy h=1e-4             0.2722  0.2812  0.4465    4.97096    3.086     29.3%     30.0%     16.1%   7.48e-63     39     31s
-1-1000     Cauchy h=0.25             0.0200  0.6046  0.3754    4.97108    2.348     46.2%     46.8%     36.1%   7.13e-96     58     46s
-1001-2000  Hooke-Jeeves              0.0104  0.5469  0.4427    4.97108    2.366     45.8%     46.4%     35.6%   2.04e-94    101     80s
-1001-2000  Nelder-Mead               0.0104  0.5463  0.4433    4.97108    2.365     45.8%     46.4%     35.7%   1.99e-94     60     48s
-1001-2000  Powell + seccion dorada   0.0122  0.5461  0.4418    4.97108    2.355     46.0%     46.6%     35.9%   1.22e-94    286    229s
-1001-2000  Cauchy h=1e-4             0.1168  0.5536  0.3296    4.97108    2.371     45.7%     46.2%     35.5%   7.11e-99     58     46s
-1001-2000  Cauchy h=0.25             0.0159  0.7198  0.2643    4.97108    2.349     46.2%     46.7%     36.1%   2.63e-96     58     46s
-2001-3000  Hooke-Jeeves              0.1250  0.5000  0.3750    4.97108    2.385     45.3%     45.9%     35.1%   1.92e-95     54     44s
-2001-3000  Nelder-Mead               0.1096  0.4205  0.4699    4.97109    2.408     44.8%     45.4%     34.5%   1.96e-94     53     43s
-2001-3000  Powell + seccion dorada   0.0877  0.4910  0.4213    4.97110    2.363     45.9%     46.4%     35.7%   1.52e-98    105     84s
-2001-3000  Cauchy h=1e-4             0.1274  0.5127  0.3599    4.97108    2.385     45.3%     45.9%     35.1%   1.03e-95     77     61s
-2001-3000  Cauchy h=0.25             0.1119  0.4207  0.4674    4.97109    2.391     45.2%     45.8%     35.0%   1.37e-95    134    107s
+1-1000     Powell + seccion dorada   0.1173  0.8214  0.0613    4.97110    2.338     46.4%     47.0%     36.4%  3.96e-100    225    187s
+1-1000     Cauchy h=1e-4             0.2722  0.2812  0.4465    4.97096    3.086     29.3%     30.0%     16.1%   7.48e-63     39     38s
+1-1000     Cauchy h=0.25             0.0200  0.6046  0.3754    4.97108    2.348     46.2%     46.8%     36.1%   7.13e-96     58     55s
+1001-2000  Hooke-Jeeves              0.0104  0.5469  0.4427    4.97108    2.366     45.8%     46.4%     35.6%   2.04e-94    101     98s
+1001-2000  Nelder-Mead               0.0104  0.5463  0.4433    4.97108    2.365     45.8%     46.4%     35.7%   1.99e-94     60     60s
+1001-2000  Powell + seccion dorada   0.0122  0.5461  0.4418    4.97108    2.355     46.0%     46.6%     35.9%   1.22e-94    286    296s
+1001-2000  Cauchy h=1e-4             0.1168  0.5536  0.3296    4.97108    2.371     45.7%     46.2%     35.5%   7.11e-99     58     62s
+1001-2000  Cauchy h=0.25             0.0159  0.7198  0.2643    4.97108    2.349     46.2%     46.7%     36.1%   2.63e-96     58     63s
+2001-3000  Hooke-Jeeves              0.1250  0.5000  0.3750    4.97108    2.385     45.3%     45.9%     35.1%   1.92e-95     54     59s
+2001-3000  Nelder-Mead               0.1096  0.4205  0.4699    4.97109    2.408     44.8%     45.4%     34.5%   1.96e-94     53     57s
+2001-3000  Powell + seccion dorada   0.0877  0.4910  0.4213    4.97110    2.363     45.9%     46.4%     35.7%   1.52e-98    105    116s
+2001-3000  Cauchy h=1e-4             0.1274  0.5127  0.3599    4.97108    2.385     45.3%     45.9%     35.1%   1.03e-95     77     85s
+2001-3000  Cauchy h=0.25             0.1119  0.4207  0.4674    4.97109    2.391     45.2%     45.8%     35.0%   1.37e-95    134    148s
 ---------------------------------------------------------------------------------------------------------------------
 (-%CUR = porcentaje de fallas menos que C.U.R.; p(CUR) = prueba de Wilcoxon pareada por escenario)
 
