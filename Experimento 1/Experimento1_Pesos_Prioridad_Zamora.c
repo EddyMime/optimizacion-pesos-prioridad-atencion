@@ -72,7 +72,7 @@ typedef struct {
     char semillas[20];
     double w[NVAR];
     double rohe_ent, mejora_iguales;
-    double rohe_val, mejora_cur, fallas_val;
+    double rohe_val, mejora_cur, fallas_val, menos_fallas_cur, p_wilcoxon_cur;
     long evals;
     double segundos;
 } Resultado;
@@ -261,6 +261,45 @@ void evaluar_regla(const Escenarios *E, int regla, const double *w, double *rohe
         sr += ((double)M / N) * S / (1.0 + H); sf += F; ss += S;
     }
     *rohe = sr / E->K; *fallas = sf / E->K; *tareas = ss / E->K;
+}
+
+// Fallas de cada escenario con una regla (para la prueba de Wilcoxon)
+void fallas_por_escenario(const Escenarios *E, int regla, const double *w, double *fallas_k)
+{
+    double wn[NVAR];
+    long S, H, F;
+    pesos_norm(w, wn);
+    for (int k = 0; k < E->K; k++) { simular_escenario(E, k, regla, wn, &S, &H, &F); fallas_k[k] = (double)F; }
+}
+
+// Prueba de rangos con signo de Wilcoxon (pareada, aproximación normal, p de dos colas)
+static int cmp_abs(const void *a, const void *b)
+{
+    double x = fabs(*(const double *)a), y = fabs(*(const double *)b);
+    return (x > y) - (x < y);
+}
+
+double wilcoxon_p(const double *x, const double *y, int n)
+{
+    double *d = (double *)malloc(sizeof(double) * n);
+    int m = 0;
+    for (int i = 0; i < n; i++) if (x[i] != y[i]) d[m++] = x[i] - y[i];
+    if (m == 0) { free(d); return 1.0; }
+    qsort(d, m, sizeof(double), cmp_abs);
+    double w_mas = 0.0, empates = 0.0;
+    for (int i = 0; i < m;) {
+        int j = i;
+        while (j + 1 < m && fabs(d[j + 1]) == fabs(d[i])) j++;
+        double rango = (i + j + 2) / 2.0, t = j - i + 1;
+        for (int q = i; q <= j; q++) if (d[q] > 0) w_mas += rango;
+        empates += t * t * t - t;
+        i = j + 1;
+    }
+    double media = m * (m + 1) / 4.0;
+    double var = m * (m + 1) * (2.0 * m + 1) / 24.0 - empates / 48.0;
+    double z = (w_mas - media) / sqrt(var);
+    free(d);
+    return erfc(fabs(z) / sqrt(2.0));
 }
 
 // Función objetivo: f(w) = -ROHE promedio
@@ -549,12 +588,15 @@ int main(int argc, char *argv[])
         const char *rn[6] = { "C.U.R.", "U.C.", "Random", "Constraint (C)", "FIFO", "Pesos iguales" };
         const int ri[6] = { REGLA_CUR, REGLA_UC, REGLA_RANDOM, REGLA_CONSTRAINT, REGLA_FIFO, REGLA_PESOS };
         FILE *fr = fopen("resultados/E1_tabla_reglas.csv", "w");
-        if (fr) fprintf(fr, "regla,rohe_val,fallas_val,tareas_val\n");
+        if (fr) fprintf(fr, "regla,rohe_val,fallas_val,tareas_val,mejora_rohe_vs_CUR_pct,cambio_fallas_vs_CUR_pct\n");
+        double ro_cur = 0, fa_cur = 0;
         for (int q = 0; q < 6; q++) {
             double ro, fa, ta;
             evaluar_regla(&VAL, ri[q], iguales, &ro, &fa, &ta);
-            printf("Validacion %-16s ROHE = %.6f  fallas = %.3f  tareas = %.2f\n", rn[q], ro, fa, ta);
-            if (fr) fprintf(fr, "%s,%.8f,%.4f,%.3f\n", rn[q], ro, fa, ta);
+            if (q == 0) { ro_cur = ro; fa_cur = fa; }
+            double dro = 100.0 * (ro / ro_cur - 1.0), dfa = 100.0 * (fa / fa_cur - 1.0);
+            printf("Validacion %-16s ROHE = %.6f (%+.2f%% vs CUR)  fallas = %.3f (%+.1f%% vs CUR)  tareas = %.2f\n", rn[q], ro, dro, fa, dfa, ta);
+            if (fr) fprintf(fr, "%s,%.8f,%.4f,%.3f,%.4f,%.4f\n", rn[q], ro, fa, ta, dro, dfa);
         }
         if (fr) fclose(fr);
     }
@@ -563,6 +605,8 @@ int main(int argc, char *argv[])
     FILE *malla = fopen("resultados/E1_malla.csv", "w");
     if (malla) fprintf(malla, "semillas,w1,w2,w3,rohe\n");
     double rohe_ig_val = rohe_promedio(&VAL, REGLA_PESOS, iguales, &fallas_ig);
+    double *fallas_cur_k = (double *)malloc(sizeof(double) * VAL.K), *fallas_opt_k = (double *)malloc(sizeof(double) * VAL.K);
+    fallas_por_escenario(&VAL, REGLA_CUR, iguales, fallas_cur_k);
     printf("Validacion: C.U.R. ROHE = %.6f (fallas %.3f); pesos iguales ROHE = %.6f (fallas %.3f)\n\n",
            rohe_cur_val, fallas_cur, rohe_ig_val, fallas_ig);
 
@@ -597,6 +641,9 @@ int main(int argc, char *argv[])
             r->segundos = (double)(clock() - t0) / CLOCKS_PER_SEC;
             r->rohe_val = rohe_promedio(&VAL, REGLA_PESOS, r->w, &r->fallas_val);
             r->mejora_cur = 100.0 * (r->rohe_val / rohe_cur_val - 1.0);
+            r->menos_fallas_cur = 100.0 * (fallas_cur - r->fallas_val) / fallas_cur;
+            fallas_por_escenario(&VAL, REGLA_PESOS, r->w, fallas_opt_k);
+            r->p_wilcoxon_cur = wilcoxon_p(fallas_opt_k, fallas_cur_k, VAL.K);
 
             printf("El optimo es: w~ = (%.4f, %.4f, %.4f)\n", r->w[0], r->w[1], r->w[2]);
             printf("ROHE: %.6f\n", r->rohe_ent);
@@ -619,22 +666,22 @@ int main(int argc, char *argv[])
     // Paso 4
     // Tabla del Experimento 1.
     FILE *out = fopen("resultados/E1_tabla_resultados.csv", "w");
-    if (out) fprintf(out, "semillas,algoritmo,w1_u,w2_r,w3_v,rohe_ent,mejora_ent_vs_iguales_pct,rohe_val,mejora_val_vs_CUR_pct,fallas_val,evaluaciones,segundos\n");
+    if (out) fprintf(out, "semillas,algoritmo,w1_u,w2_r,w3_v,rohe_ent,mejora_ent_vs_iguales_pct,rohe_val,mejora_val_vs_CUR_pct,fallas_val,evaluaciones,segundos,pct_menos_fallas_vs_CUR,p_wilcoxon_vs_CUR\n");
 
     printf("\n=====================================================================================================================\n");
     printf("TABLA DEL EXPERIMENTO 1 (inicio w0 = (%g, %g, %g); validacion: semillas 10001-11000)\n", x0[0], x0[1], x0[2]);
     printf("=====================================================================================================================\n");
-    printf("%-10s %-24s %7s %7s %7s %10s %9s %10s %9s %8s %6s %8s\n",
-           "Semillas", "Algoritmo", "w1(u)", "w2(r)", "w3(v)", "ROHE ent", "%vs ig.", "ROHE val", "%vs CUR", "Fallas", "Evals", "Tiempo");
+    printf("%-10s %-24s %7s %7s %7s %10s %9s %10s %9s %8s %8s %10s %6s %8s\n",
+           "Semillas", "Algoritmo", "w1(u)", "w2(r)", "w3(v)", "ROHE ent", "%vs ig.", "ROHE val", "%vs CUR", "Fallas", "-%CUR", "p(CUR)", "Evals", "Tiempo");
     printf("---------------------------------------------------------------------------------------------------------------------\n");
     for (int i = 0; i < nres; i++) {
         Resultado *r = &R[i];
-        printf("%-10s %-24s %7.4f %7.4f %7.4f %10.6f %+8.2f%% %10.6f %+8.2f%% %8.3f %6ld %7.2fs\n",
+        printf("%-10s %-24s %7.4f %7.4f %7.4f %10.6f %+8.2f%% %10.6f %+8.2f%% %8.3f %7.1f%% %10.2e %6ld %7.2fs\n",
                r->semillas, r->nombre, r->w[0], r->w[1], r->w[2], r->rohe_ent, r->mejora_iguales,
-               r->rohe_val, r->mejora_cur, r->fallas_val, r->evals, r->segundos);
-        if (out) fprintf(out, "%s,%s,%.4f,%.4f,%.4f,%.8f,%.4f,%.8f,%.4f,%.3f,%ld,%.2f\n",
+               r->rohe_val, r->mejora_cur, r->fallas_val, r->menos_fallas_cur, r->p_wilcoxon_cur, r->evals, r->segundos);
+        if (out) fprintf(out, "%s,%s,%.4f,%.4f,%.4f,%.8f,%.4f,%.8f,%.4f,%.3f,%ld,%.2f,%.3f,%.3e\n",
                          r->semillas, r->nombre, r->w[0], r->w[1], r->w[2], r->rohe_ent, r->mejora_iguales,
-                         r->rohe_val, r->mejora_cur, r->fallas_val, r->evals, r->segundos);
+                         r->rohe_val, r->mejora_cur, r->fallas_val, r->evals, r->segundos, r->menos_fallas_cur, r->p_wilcoxon_cur);
     }
     printf("---------------------------------------------------------------------------------------------------------------------\n");
     printf("Referencias en validacion: C.U.R. ROHE = %.6f, fallas = %.3f | pesos iguales ROHE = %.6f, fallas = %.3f\n",

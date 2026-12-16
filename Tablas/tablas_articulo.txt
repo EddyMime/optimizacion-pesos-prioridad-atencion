@@ -1,0 +1,36 @@
+Tablas del articulo (calculadas a partir de los CSV de resultados)
+
+================ EXPERIMENTO 1 ================
+Algoritmo                 w1 (u)          w2 (r)          w3 (v)          Fallas  -%CUR   ROHE vs CUR  p max (Wilcoxon)  Evals
+Hooke-Jeeves              0.235 (0.094)   0.765 (0.094)   0.000 (0.000)     9.32   24.3%    +4.53%      4.33e-76         88
+Nelder-Mead               0.215 (0.097)   0.781 (0.095)   0.003 (0.004)     9.31   24.4%    +4.53%      4.56e-77         63
+Powell + seccion dorada   0.021 (0.014)   0.976 (0.015)   0.003 (0.002)     9.24   25.0%    +4.47%      2.26e-79        186
+Cauchy h=0.25             0.274 (0.036)   0.721 (0.040)   0.004 (0.004)     9.34   24.1%    +4.51%      2.08e-77         77
+Cauchy h=1e-4             0.415 (0.141)   0.306 (0.046)   0.279 (0.095)    11.61    5.7%    +0.12%      1.76e-06         33
+
+Reglas fijas (validacion)          ROHE        ROHE vs CUR   Fallas    Fallas vs CUR
+C.U.R.                             0.021417      +0.00%      12.31       +0.0%
+U.C.                               0.021399      -0.08%      12.45       +1.1%
+Random                             0.021517      +0.47%      11.54       -6.3%
+Constraint (C)                     0.020706      -3.32%      24.46      +98.7%
+FIFO                               0.020831      -2.74%      12.85       +4.3%
+Pesos iguales                      0.021389      -0.13%      11.56       -6.1%
+
+================ EXPERIMENTO 2 ================
+Algoritmo                 w1 (u)          w2 (r)          w3 (v)          Fallas  -%CUR   ROHE vs CUR  p max (Wilcoxon)  Evals
+Hooke-Jeeves              0.066 (0.057)   0.503 (0.043)   0.432 (0.052)     2.38   45.4%    +0.01%      2.04e-94         89
+Nelder-Mead               0.059 (0.050)   0.485 (0.063)   0.456 (0.013)     2.40   45.0%    +0.01%      1.25e-92         59
+Powell + seccion dorada   0.072 (0.054)   0.620 (0.177)   0.308 (0.214)     2.35   46.1%    +0.01%      1.22e-94        205
+Cauchy h=0.25             0.049 (0.054)   0.582 (0.151)   0.369 (0.102)     2.36   45.9%    +0.01%      1.37e-95         83
+Cauchy h=1e-4             0.172 (0.087)   0.449 (0.147)   0.379 (0.061)     2.61   40.1%    +0.01%      7.48e-63         58
+
+Reglas fijas (validacion)          ROHE        ROHE vs CUR   Fallas    Fallas vs CUR
+C.U.R. (Fleet-DAgger)              4.970683      +0.00%       4.36       +0.0%
+Fleet-EnsembleDAgger (U.C.)        4.970676      -0.00%       4.41       +1.1%
+Random                             4.970837      +0.00%       3.67      -16.0%
+Constraint (C)                     7.952546     +59.99%    2557.47   +58503.8%
+FIFO (ThriftyDAgger)               4.970818      +0.00%       3.68      -15.8%
+Pesos iguales                      4.970945      +0.01%       3.14      -28.0%
+
+(-%CUR = porcentaje de fallas menos que C.U.R.; p max = el mayor p de Wilcoxon contra C.U.R. de las 3 semillas)
+Guardadas: Tablas/tablas_articulo.txt y Tablas/tablas_articulo.tex (filas para pegar en las tablas del articulo)

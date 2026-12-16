@@ -3,7 +3,7 @@
 **Edwin Baruch Zamora Carmona**
 Instituto de Investigaciones en Inteligencia Artificial, Universidad Veracruzana, Xalapa, Veracruz, México.
 
-En este repositorio guardo los programas, los datos y los resultados de mi proyecto de optimización. El escenario es una flota de robots simulados con un solo operador humano (por ejemplo, alguien con un visor de realidad virtual) que tiene que decidir a qué robot ayudar primero. Cada robot que pide ayuda recibe una prioridad
+En este repositorio guardo los programas, los datos y los resultados de mi proyecto de optimización. El escenario es una flota de robots, reproducida con una simulación de eventos discretos en C, con pocos operadores humanos (por ejemplo, alguien con un visor de realidad virtual) que tienen que decidir a qué robot ayudar primero. Cada robot que pide ayuda recibe una prioridad
 
 $$P_i = \tilde w_1 u_i + \tilde w_2 r_i + \tilde w_3 v_i ,$$
 
@@ -24,7 +24,7 @@ Todos arrancan en $\mathbf w^{(0)} = (1, 1, 1)$.
 
 **Experimento 1.** Flota de $N = 10$ robots y $M = 1$ operador (la proporción 10:1 de Fleet-DAgger), $T = 1000$ pasos, $t_T = 10$, $t_R = 20$, $\theta = 0.85$. Uso tres juegos de 1000 escenarios para entrenar (semillas 1–1000, 1001–2000 y 2001–3000) y 1000 escenarios nuevos para validar (semillas 10001–11000).
 
-**Experimento 2.** Los parámetros exactos de Fleet-DAgger: $N = 100$, $M = 10$, $T = 10 000$, $t_T = 5$, $t_R = 5$ y el tiempo humano en cientos de pasos. Comparo los pesos optimizados contra las reglas de Fleet-DAgger (C.U.R., Fleet-EnsembleDAgger U.C., Random, Constraint), contra FIFO (ThriftyDAgger) y contra pesos iguales, y cuento cuántas fallas tienen de menos. La diferencia en fallas la pruebo con Wilcoxon pareado por escenario.
+**Experimento 2.** Los parámetros exactos de Fleet-DAgger: $N = 100$, $M = 10$, $T = 10 000$, $t_T = 5$, $t_R = 5$ y el tiempo humano en cientos de pasos. Comparo los pesos optimizados contra las reglas de Fleet-DAgger (C.U.R., Fleet-EnsembleDAgger U.C., Random, Constraint), contra FIFO (orden de llegada) y contra pesos iguales, y cuento cuántas fallas tienen de menos. La diferencia en fallas la pruebo con Wilcoxon pareado por escenario.
 
 En los dos experimentos, cada tarea tiene $u, r \sim U(0,1)$, una duración de 20 a 60 pasos y una falla geométrica con probabilidad $0.02 r$ por paso de espera. La urgencia no es un dato: se calcula mientras el robot espera, como $v = \min(1, \text{espera}/40)$.
 
@@ -36,6 +36,7 @@ En los dos experimentos, cada tarea tiene $u, r \sim U(0,1)$, una duración de 2
 2_prueba_experimento2.bat        prueba rápida del Experimento 2 (K = 10)
 3_experimento2_completo.bat      Experimento 2 completo (K = 1000)
 4_hacer_graficas.bat             dibuja las gráficas a partir de los CSV de resultados
+5_tablas_articulo.bat            arma las tablas del artículo a partir de los CSV de resultados
 Experimento 1/
   Experimento1_Pesos_Prioridad_Zamora.c
   datos/                         los 4 juegos de escenarios en CSV (600 000 filas cada uno)
@@ -48,9 +49,15 @@ Experimento 2/
 Graficas/
   Graficas_Experimentos_Zamora.c lee los CSV de resultados y dibuja las gráficas en SVG
   convertir_png.ps1              convierte los SVG a PNG con Microsoft Edge
+Tablas/
+  Tablas_Articulo_Zamora.c       lee los CSV de resultados y calcula las tablas del artículo
+  tablas_articulo.txt            tablas en texto (pesos, fallas, % contra C.U.R., ROHE, Wilcoxon)
+  tablas_articulo.tex            las mismas filas listas para LaTeX
 ```
 
-Los CSV de `datos/` tienen las columnas `semilla, robot, tarea, u, r, duracion, exito, paso_falla`. En el Experimento 2 los escenarios no se guardan (pesarían varios GB): el programa genera cada uno a partir de su semilla.
+Los CSV de `datos/` tienen las columnas `semilla, robot, tarea, u, r, duracion, exito, paso_falla`. Estos CSV los generé con un script auxiliar hecho con ayuda de una herramienta de inteligencia artificial; no está en el repositorio, pero los archivos traen sus semillas y todos los resultados salen de correr los programas en C. En el Experimento 2 los escenarios no se guardan (pesarían varios GB): el programa genera cada uno a partir de su semilla.
+
+En las tablas de salida del Experimento 2 la regla FIFO aparece con la etiqueta "FIFO (ThriftyDAgger)"; es la regla de orden de llegada, no ThriftyDAgger.
 
 ## Cómo correrlo
 
@@ -71,6 +78,13 @@ gcc -std=c11 -O2 -o Graficas.exe Graficas_Experimentos_Zamora.c -lm
 .\Graficas.exe
 ```
 
+Para las tablas del artículo, dentro de `Tablas/`:
+
+```
+gcc -std=c11 -O2 -o Tablas.exe Tablas_Articulo_Zamora.c -lm
+.\Tablas.exe
+```
+
 Los argumentos son el punto inicial $(w_1, w_2, w_3)$ y, en el Experimento 2, el número de escenarios por juego $K$. Sin argumentos, el programa los pregunta.
 
 ## Resultados
@@ -87,7 +101,7 @@ Los argumentos son el punto inicial $(w_1, w_2, w_3)$ y, en el Experimento 2, el
 
 (media ± desviación estándar en los tres juegos de semillas)
 
-**Experimento 2** (parámetros de Fleet-DAgger, $K = 1000$). Con los pesos optimizados, las fallas bajan de 4.36 (C.U.R.) a entre 2.34 y 2.43 por escenario: alrededor de 45 % menos que C.U.R. y que U.C., y 35 % menos que FIFO, con $p < 10^{-90}$ (Wilcoxon). La única excepción es Cauchy con $h = 10^{-4}$ en la primera semilla, que se queda en 3.09 fallas (29 % menos que C.U.R.). El ROHE casi no cambia, porque con 10 operadores casi nadie espera y la función es prácticamente plana.
+**Experimento 2** (parámetros de Fleet-DAgger, $K = 1000$). Con los pesos optimizados, las fallas bajan de 4.36 (C.U.R.) a entre 2.34 y 2.43 por escenario: alrededor de 45 % menos que C.U.R. y que U.C., y 35 % menos que FIFO, con $p < 10^{-90}$ (Wilcoxon). La única excepción es Cauchy con $h = 10^{-4}$ en la primera semilla, que se queda en 3.09 fallas (29 % menos que C.U.R.). El ROHE casi no cambia (alrededor de 0.01 % más que C.U.R.): en este experimento la función es prácticamente plana.
 
 ### Gráficas
 
